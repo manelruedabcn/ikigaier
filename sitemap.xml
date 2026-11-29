@@ -115,6 +115,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.ikigaier.com/es/blog/sentido-de-la-vida-camino/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.ikigaier.com/es/blog/musubi-ikigai/</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
@@ -307,6 +313,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.ikigaier.com/ca/blog/sentit-de-la-vida-cami/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.ikigaier.com/ca/blog/musubi-ikigai/</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
@@ -401,6 +413,12 @@
     <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.ikigaier.com/en/blog/meaning-of-life-path/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.ikigaier.com/en/blog/musubi-ikigai/</loc>

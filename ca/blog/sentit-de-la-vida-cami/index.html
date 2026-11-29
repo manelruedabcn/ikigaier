@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html lang="ca">
+<head>
+<!-- Analítica con consentimiento: Google Analytics y GTM solo se cargan si la
+     persona acepta en el aviso de cookies (/assets/js/cookies.js) -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+window.ikiCargarAnalitica=function(){
+  if(window.ikiAnaliticaCargada)return;window.ikiAnaliticaCargada=true;
+  gtag('consent','update',{analytics_storage:'granted'});
+  gtag('js',new Date());gtag('config','G-T2ZZKZFLHH');
+  dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+  ['https://www.googletagmanager.com/gtag/js?id=G-T2ZZKZFLHH','https://www.googletagmanager.com/gtm.js?id=GTM-K7BXTLDM'].forEach(function(u){
+    var s=document.createElement('script');s.async=true;s.src=u;document.head.appendChild(s);});
+};
+try{var c=JSON.parse(localStorage.getItem('iki-cookies')||'null');
+  if(c&&c.e==='si'&&Date.now()-c.t<31536000000)ikiCargarAnalitica();}catch(e){}
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FDFBF7">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="description" content="Durant anys vaig pensar que el sentit de la vida es trobava d’una vegada. Avui el veig com un camí que es recorre cada dia, i a això li he dit ikigaier.">
+<title>Buscar el sentit de la vida és un camí · ikigaier</title>
+  <link rel="canonical" href="https://www.ikigaier.com/ca/blog/sentit-de-la-vida-cami/">
+  <link rel="alternate" hreflang="es" href="https://www.ikigaier.com/es/blog/sentido-de-la-vida-camino/">
+  <link rel="alternate" hreflang="ca" href="https://www.ikigaier.com/ca/blog/sentit-de-la-vida-cami/">
+  <link rel="alternate" hreflang="en" href="https://www.ikigaier.com/en/blog/meaning-of-life-path/">
+  <link rel="alternate" hreflang="x-default" href="https://www.ikigaier.com/es/blog/sentido-de-la-vida-camino/">
+<link rel="icon" type="image/png" sizes="any" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="manifest" href="/assets/site.webmanifest">
+<meta property="og:site_name" content="ikigaier">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:title" content="Buscar sentit és un camí: el que he anomenat ikigaier">
+<meta property="og:description" content="Durant anys vaig pensar que el sentit de la vida es trobava d’una vegada. Avui el veig com un camí que es recorre cada dia, i a això li he dit ikigaier.">
+<meta property="og:url" content="https://www.ikigaier.com/ca/blog/sentit-de-la-vida-cami/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ca_ES">
+<meta property="og:image" content="https://www.ikigaier.com/assets/images/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ikigaier · L’ikigai que no t’han explicat · per Manel Rueda">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Buscar sentit és un camí: el que he anomenat ikigaier">
+<meta name="twitter:description" content="Durant anys vaig pensar que el sentit de la vida es trobava d’una vegada. Avui el veig com un camí que es recorre cada dia, i a això li he dit ikigaier.">
+<meta name="twitter:image" content="https://www.ikigaier.com/assets/images/og-image.png?v=2">
+<meta name="twitter:image:alt" content="ikigaier · L’ikigai que no t’han explicat · per Manel Rueda">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css?v=15">
+<link rel="stylesheet" href="/assets/css/talleres.css?v=2">
+<link rel="stylesheet" href="/assets/css/article.css?v=6">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.ikigaier.com/#website",
+      "url": "https://www.ikigaier.com/",
+      "name": "ikigaier",
+      "inLanguage": "ca",
+      "publisher": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "description": "Projecte editorial de Manel Rueda sobre l’ikigai conscient: llibres, test d’ikigai gratuït, tallers i blog.",
+      "potentialAction": {
+        "@type": "ReadAction",
+        "target": "https://www.ikigaier.com/ca/blog/"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.ikigaier.com/#organization",
+      "name": "ikigaier",
+      "url": "https://www.ikigaier.com/",
+      "logo": "https://www.ikigaier.com/assets/images/logo-ikigaier-bicolor.png?v=11",
+      "founder": {
+        "@id": "https://www.ikigaier.com/#person"
+      },
+      "description": "ikigaier és l’enfocament sobre l’ikigai creat per Manel Rueda. Uneix l’ikigai actiu (el que fas i aportes) amb l’ikigai conscient (com ho vius). Llibres, test d’ikigai gratuït, tallers i newsletter.",
+      "sameAs": [
+        "https://manelrueda.com",
+        "https://ikigaier.substack.com",
+        "https://substack.com/@manelrueda",
+        "https://www.instagram.com/manel_rueda/",
+        "https://www.tiktok.com/@manelbcn68",
+        "https://www.amazon.es/stores/Manel-Rueda/author/B0GX5X8QX7"
+      ],
+      "email": "hola@ikigaier.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "informació",
+        "email": "hola@ikigaier.com",
+        "availableLanguage": [
+          "es",
+          "ca",
+          "en"
+        ]
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ES"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.ikigaier.com/#person",
+      "name": "Manel Rueda",
+      "url": "https://www.ikigaier.com/ca/manel-rueda/",
+      "image": "https://www.ikigaier.com/assets/images/manel-rueda.jpg?v=3",
+      "jobTitle": "Autor",
+      "sameAs": [
+        "https://manelrueda.com",
+        "https://ikigaier.substack.com",
+        "https://substack.com/@manelrueda",
+        "https://www.instagram.com/manel_rueda/",
+        "https://www.amazon.es/stores/Manel-Rueda/author/B0GX5X8QX7"
+      ],
+      "description": "Autor i creador d’ikigaier. Escriu sobre l’ikigai conscient i la unió del fer i l’ésser.",
+      "worksFor": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ES"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "informació",
+        "email": "hola@ikigaier.com"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.ikigaier.com/ca/blog/sentit-de-la-vida-cami/#article",
+      "isPartOf": {
+        "@id": "https://www.ikigaier.com/#website"
+      },
+      "mainEntityOfPage": "https://www.ikigaier.com/ca/blog/sentit-de-la-vida-cami/",
+      "headline": "Buscar sentit és un camí: el que he anomenat ikigaier",
+      "description": "Durant anys vaig pensar que el sentit de la vida es trobava d’una vegada. Avui el veig com un camí que es recorre cada dia, i a això li he dit ikigaier.",
+      "inLanguage": "ca",
+      "image": "https://www.ikigaier.com/assets/images/og-image.png?v=2",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "articleSection": "Ikigai",
+      "author": {
+        "@id": "https://www.ikigaier.com/#person"
+      },
+      "publisher": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Ikigai"
+        },
+        {
+          "@type": "Thing",
+          "name": "Sentit de la vida"
+        },
+        {
+          "@type": "Thing",
+          "name": "ikigaier"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.ikigaier.com/ca/blog/sentit-de-la-vida-cami/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inici",
+          "item": "https://www.ikigaier.com/ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.ikigaier.com/ca/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Buscar sentit és un camí",
+          "item": "https://www.ikigaier.com/ca/blog/sentit-de-la-vida-cami/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.ikigaier.com/ca/blog/sentit-de-la-vida-cami/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ikigaier és el mateix que ikigai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. ikigai és una paraula japonesa. ikigaier és el nom que dono a qui recorre el camí d’unir el que fa amb com ho viu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L’ikigai es troba d’una vegada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Segons la meva experiència, no. Canvia amb la vida, i es treballa tornant-lo a mirar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Per on començo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pel test d’ikigai gratuït. Et diu què et sosté ara i què mereix atenció."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Salta al contingut</a>
+<header class="site-header">
+<div class="site-header-inner">
+<a href="/ca/" class="site-header-logo" aria-label="ikigaier · Inici">
+<img src="/assets/images/logo-ikigaier-bicolor-600.webp" srcset="/assets/images/logo-ikigaier-bicolor-400.webp 400w, /assets/images/logo-ikigaier-bicolor-600.webp 600w" sizes="(max-width: 760px) 193px, 293px" alt="ikigaier" width="293" height="92" fetchpriority="high">
+</a>
+<button class="nav-toggle" id="nav-toggle" aria-label="Obrir el menú" aria-expanded="false" aria-controls="nav-links">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<nav class="site-header-nav" id="nav-links" aria-label="Navegació principal">
+        <a href="/ca/">Inici</a>
+        <a href="/ca/llibres/">Llibres</a>
+        <a href="/ca/tallers/">Tallers</a>
+        <a href="/ca/ikigai/">Ikigai</a>
+        <a href="/ca/que-es-ikigaier/">Què és ikigaier</a>
+        <a href="/ca/blog/" aria-current="page">Blog</a>
+        <a href="/ca/manel-rueda/">Sobre mi</a>
+        <a href="https://app.ikigaier.com/ca/login">Entrar</a>
+        <a href="/ca/test-d-ikigai/" class="nav-destacado">Test ikigai gratuït</a>
+        <a href="/es/blog/sentido-de-la-vida-camino/" hreflang="es" lang="es" class="nav-idioma" title="Castellano" aria-label="Castellano"><span class="nav-idioma-corto" aria-hidden="true">ES</span><span class="nav-idioma-largo">Castellano</span></a>
+        <a href="/en/blog/meaning-of-life-path/" hreflang="en" lang="en" class="nav-idioma" title="English" aria-label="English"><span class="nav-idioma-corto" aria-hidden="true">EN</span><span class="nav-idioma-largo">English</span></a>
+      </nav>
+</div>
+<div class="nav-overlay" id="nav-overlay"></div>
+</header>
+<nav class="breadcrumb" aria-label="Fil d’Ariadna">
+    <a href="/ca/">Inici</a><span aria-hidden="true">›</span><a href="/ca/blog/">Blog</a><span aria-hidden="true">›</span><span>Buscar sentit és un camí</span>
+  </nav>
+
+  <main id="contenido">
+    <article class="article-wrap">
+
+      <header class="article-head">
+        <h1>Buscar sentit és un camí: el que he anomenat ikigaier</h1>
+        <p class="article-standfirst">Durant anys vaig pensar que el sentit de la vida es trobava d’una vegada. Avui el veig com un camí que es recorre cada dia. A qui el recorre li he dit ikigaier.</p>
+        <div class="article-byline">
+          <span class="author"><a href="/ca/manel-rueda/">Manel Rueda</a></span>
+          <span class="role">Autor i creador d’ikigaier</span>
+          <time datetime="2026-11-29">29 de novembre de 2026</time>
+        </div>
+      </header>
+
+      <div class="prose">
+
+        <p>Durant molt de temps vaig pensar que el sentit de la vida era una cosa que es trobava, com qui troba les claus sota el sofà. Es busca, apareix i es deixa de buscar.</p>
+
+        <p>Aquesta idea em va caure fa uns deu anys, un matí a Querétaro. Havia aconseguit gairebé tot el que m’havia proposat. Si el sentit fos un objecte, ja l’hauria de tenir a la butxaca. I tanmateix el compte no sortia.</p>
+
+        <h2 id="diagrama">El que el diagrama suggereix sense dir-ho</h2>
+
+        <p>El <a href="/ca/blog/diagrama-ikigai/">dibuix dels quatre cercles</a> té un problema que no és en el que diu, sinó en el que dona a entendre. Posa un punt al centre, i un punt és un lloc on s’arriba. Hi arribes, t’hi quedes i ja està.</p>
+
+        <p>En japonès, <a href="/ca/blog/ikigai-significat/">ikigai és una paraula corrent</a>. La gent la fa servir per a coses petites: un nét, un hort, la feina de cada matí. I aquestes coses canvien al llarg de la vida. El que et sostenia als trenta pot no sostenir-te als cinquanta, i això no vol dir que ho fessis malament.</p>
+
+        <h2 id="ikigaier">Per què li vaig dir ikigaier</h2>
+
+        <p>La paraula japonesa és ikigai; qui la camina és un <a href="/ca/que-es-ikigaier/">ikigaier</a>. Li vaig posar aquest nom perquè necessitava una paraula per a la persona que recorre el camí, i no per a la meta.</p>
+
+        <p>Aquest camí té dues cares que convé portar juntes. Una és el que fas, el que construeixes i aportes: l’ikigai actiu. L’altra és com ho vius, des d’on ho fas: l’ikigai conscient. Hi ha èpoques en què tibes més de l’una que de l’altra. El camí consisteix a notar quan s’han separat i tornar-les a ajuntar.</p>
+
+        <h2 id="caminar">Com es nota que vas caminant</h2>
+
+        <p>No hi ha cap senyal gran. Jo ho noto en què me n’adono abans. Abans trigava anys a veure que m’havia allunyat de mi. Ara de vegades ho veig en una setmana, de vegades en una tarda. I torno abans.</p>
+
+        <p>Als <a href="/ca/tallers/">tallers</a> ho treballem amb gestos senzills: aturar-se i escoltar, mirar on t’has allunyat de tu, reconèixer les màscares que et poses, baixar del cap al cos i triar un primer pas. Cap no es fa una vegada i ja està. Per això parlo de camí.</p>
+
+        <h2 id="origen">El camí va començar abans que la paraula</h2>
+
+        <p>Si miro enrere, el trobo molt abans de conèixer l’ikigai. De jove, els estius al poble, a Andalusia, vaig muntar a la cambra de la casa dels meus avis el que en dèiem l’escola del duro. Feia classes i cobrava un duro al dia. Era la meva versió de l’escola de la perra gorda que m’havia explicat el meu pare.</p>
+
+        <p>No sabia que allò tingués nom. Avui el veig com l’origen del meu ikigai: explicar les coses perquè siguin fàcils i compartir-les. Molts anys després continuo fent el mateix, amb altres eines.</p>
+
+        <h2 id="preguntas">Preguntes freqüents</h2>
+        <div class="faq">
+          <div class="faq-item">
+            <h3>ikigaier és el mateix que ikigai?</h3>
+            <p>No. ikigai és una paraula japonesa. ikigaier és el nom que dono a qui recorre el camí d’unir el que fa amb com ho viu.</p>
+          </div>
+          <div class="faq-item">
+            <h3>L’ikigai es troba d’una vegada?</h3>
+            <p>Segons la meva experiència, no. Canvia amb la vida, i es treballa tornant-lo a mirar.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Per on començo?</h3>
+            <p>Pel test d’ikigai gratuït. Et diu què et sosté ara i què mereix atenció.</p>
+          </div>
+        </div>
+
+        <aside class="sigue-leyendo" aria-label="Continua llegint">
+          <p class="sigue-etiqueta">Continua llegint</p>
+          <ul>
+            <li><a href="/ca/que-es-ikigaier/">Què és ikigaier</a></li>
+            <li><a href="/ca/blog/diagrama-ikigai/">Diagrama de l’ikigai: què significa i d’on ve</a></li>
+            <li><a href="/ca/blog/ikigai-significat/">Ikigai: significat de la paraula japonesa</a></li>
+          </ul>
+        </aside>
+
+        <div class="programa-bloque">
+          <p class="programa-etiqueta">Test d’ikigai · gratuït</p>
+          <h3>El que et falta és en el que fas o en com ho vius?</h3>
+          <p>El test ikigaier t’ho diu en 16 preguntes: què et sosté, què demana la teva atenció i un exercici per a la setmana. En acabar, si vols, pots continuar amb un mes d’exercicis: dos correus per setmana durant quatre setmanes, més benvinguda i tancament, gratuït.</p>
+          <a href="/ca/test-d-ikigai/" class="btn btn-primary">Fer el test d’ikigai →</a>
+          <p class="programa-nota">Gratuït · sense registre · uns deu minuts</p>
+        </div>
+
+      </div>
+    </article>
+  </main>
+
+<footer class="site-footer">
+<picture>
+<source srcset="/assets/images/ikionda-separador-300.webp" type="image/webp">
+<img class="footer-ikionda" src="/assets/images/ikionda-separador-300.png" alt="Ona d’ikigaier" width="150" height="113" aria-hidden="true" decoding="async">
+</picture>
+<p>ikigaier · Manel Rueda · 2026</p>
+<p class="footer-legal"><a href="/ca/privacitat/">Política de privacitat</a> · <a href="/ca/galetes/">Política de galetes</a> · <button type="button" class="iki-cookies-config" data-cookies-config>Configurar galetes</button></p>
+<a class="footer-link-back" href="https://manelrueda.com" target="_blank" rel="me noopener">← tornar a manelrueda.com</a>
+</footer>
+<script src="/assets/js/main.js?v=2" defer=""></script>
+<script src="/assets/js/guia.js?v=9" defer></script>
+  <script src="/assets/js/cookies.js?v=2" defer></script>
+</body>
+</html>

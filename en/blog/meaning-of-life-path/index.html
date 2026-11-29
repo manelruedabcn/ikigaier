@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<!-- Analítica con consentimiento: Google Analytics y GTM solo se cargan si la
+     persona acepta en el aviso de cookies (/assets/js/cookies.js) -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+window.ikiCargarAnalitica=function(){
+  if(window.ikiAnaliticaCargada)return;window.ikiAnaliticaCargada=true;
+  gtag('consent','update',{analytics_storage:'granted'});
+  gtag('js',new Date());gtag('config','G-T2ZZKZFLHH');
+  dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+  ['https://www.googletagmanager.com/gtag/js?id=G-T2ZZKZFLHH','https://www.googletagmanager.com/gtm.js?id=GTM-K7BXTLDM'].forEach(function(u){
+    var s=document.createElement('script');s.async=true;s.src=u;document.head.appendChild(s);});
+};
+try{var c=JSON.parse(localStorage.getItem('iki-cookies')||'null');
+  if(c&&c.e==='si'&&Date.now()-c.t<31536000000)ikiCargarAnalitica();}catch(e){}
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FDFBF7">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="description" content="For years I thought the meaning of life was something you found once and for all. Now I see it as a path walked day by day, and that is what I call ikigaier.">
+<title>The search for meaning in life is a path · ikigaier</title>
+  <link rel="canonical" href="https://www.ikigaier.com/en/blog/meaning-of-life-path/">
+  <link rel="alternate" hreflang="es" href="https://www.ikigaier.com/es/blog/sentido-de-la-vida-camino/">
+  <link rel="alternate" hreflang="ca" href="https://www.ikigaier.com/ca/blog/sentit-de-la-vida-cami/">
+  <link rel="alternate" hreflang="en" href="https://www.ikigaier.com/en/blog/meaning-of-life-path/">
+  <link rel="alternate" hreflang="x-default" href="https://www.ikigaier.com/es/blog/sentido-de-la-vida-camino/">
+<link rel="icon" type="image/png" sizes="any" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="manifest" href="/assets/site.webmanifest">
+<meta property="og:site_name" content="ikigaier">
+<meta property="og:locale:alternate" content="ca_ES">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:title" content="The search for meaning is a path: what I call ikigaier">
+<meta property="og:description" content="For years I thought the meaning of life was something you found once and for all. Now I see it as a path walked day by day, and that is what I call ikigaier.">
+<meta property="og:url" content="https://www.ikigaier.com/en/blog/meaning-of-life-path/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://www.ikigaier.com/assets/images/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ikigaier · The ikigai nobody told you about · by Manel Rueda">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The search for meaning is a path: what I call ikigaier">
+<meta name="twitter:description" content="For years I thought the meaning of life was something you found once and for all. Now I see it as a path walked day by day, and that is what I call ikigaier.">
+<meta name="twitter:image" content="https://www.ikigaier.com/assets/images/og-image.png?v=2">
+<meta name="twitter:image:alt" content="ikigaier · The ikigai nobody told you about · by Manel Rueda">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css?v=15">
+<link rel="stylesheet" href="/assets/css/talleres.css?v=2">
+<link rel="stylesheet" href="/assets/css/article.css?v=6">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.ikigaier.com/#website",
+      "url": "https://www.ikigaier.com/",
+      "name": "ikigaier",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "description": "Manel Rueda’s editorial project on conscious ikigai: books, a free ikigai test, workshops and a blog.",
+      "potentialAction": {
+        "@type": "ReadAction",
+        "target": "https://www.ikigaier.com/en/blog/"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.ikigaier.com/#organization",
+      "name": "ikigaier",
+      "url": "https://www.ikigaier.com/",
+      "logo": "https://www.ikigaier.com/assets/images/logo-ikigaier-bicolor.png?v=11",
+      "founder": {
+        "@id": "https://www.ikigaier.com/#person"
+      },
+      "description": "ikigaier is the approach to ikigai created by Manel Rueda. It brings together active ikigai (what you do and contribute) and conscious ikigai (how you live it). Books, a free ikigai test, workshops and a newsletter.",
+      "sameAs": [
+        "https://manelrueda.com",
+        "https://ikigaier.substack.com",
+        "https://substack.com/@manelrueda",
+        "https://www.instagram.com/manel_rueda/",
+        "https://www.tiktok.com/@manelbcn68",
+        "https://www.amazon.es/stores/Manel-Rueda/author/B0GX5X8QX7"
+      ],
+      "email": "hola@ikigaier.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "general enquiries",
+        "email": "hola@ikigaier.com",
+        "availableLanguage": [
+          "es",
+          "ca",
+          "en"
+        ]
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ES"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.ikigaier.com/#person",
+      "name": "Manel Rueda",
+      "url": "https://www.ikigaier.com/en/manel-rueda/",
+      "image": "https://www.ikigaier.com/assets/images/manel-rueda.jpg?v=3",
+      "jobTitle": "Author",
+      "sameAs": [
+        "https://manelrueda.com",
+        "https://ikigaier.substack.com",
+        "https://substack.com/@manelrueda",
+        "https://www.instagram.com/manel_rueda/",
+        "https://www.amazon.es/stores/Manel-Rueda/author/B0GX5X8QX7"
+      ],
+      "description": "Author and creator of ikigaier. He writes about conscious ikigai and bringing doing and being together.",
+      "worksFor": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ES"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "general enquiries",
+        "email": "hola@ikigaier.com"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.ikigaier.com/en/blog/meaning-of-life-path/#article",
+      "isPartOf": {
+        "@id": "https://www.ikigaier.com/#website"
+      },
+      "mainEntityOfPage": "https://www.ikigaier.com/en/blog/meaning-of-life-path/",
+      "headline": "The search for meaning is a path: what I call ikigaier",
+      "description": "For years I thought the meaning of life was something you found once and for all. Now I see it as a path walked day by day, and that is what I call ikigaier.",
+      "inLanguage": "en",
+      "image": "https://www.ikigaier.com/assets/images/og-image.png?v=2",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "articleSection": "Ikigai",
+      "author": {
+        "@id": "https://www.ikigaier.com/#person"
+      },
+      "publisher": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Ikigai"
+        },
+        {
+          "@type": "Thing",
+          "name": "Meaning of life"
+        },
+        {
+          "@type": "Thing",
+          "name": "ikigaier"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.ikigaier.com/en/blog/meaning-of-life-path/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ikigaier.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.ikigaier.com/en/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The search for meaning is a path",
+          "item": "https://www.ikigaier.com/en/blog/meaning-of-life-path/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.ikigaier.com/en/blog/meaning-of-life-path/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is ikigaier the same as ikigai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. ikigai is a Japanese word. ikigaier is the name I give to the person who walks the path of bringing what they do together with how they live it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you find your ikigai once and for all?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In my experience, no. It changes over a lifetime, and you work on it by looking at it again."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where do I start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With the free ikigai test. It tells you what holds you up right now and what deserves your attention."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Skip to content</a>
+<header class="site-header">
+<div class="site-header-inner">
+<a href="/en/" class="site-header-logo" aria-label="ikigaier · Home">
+<img src="/assets/images/logo-ikigaier-bicolor-600.webp" srcset="/assets/images/logo-ikigaier-bicolor-400.webp 400w, /assets/images/logo-ikigaier-bicolor-600.webp 600w" sizes="(max-width: 760px) 193px, 293px" alt="ikigaier" width="293" height="92" fetchpriority="high">
+</a>
+<button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<nav class="site-header-nav" id="nav-links" aria-label="Main navigation">
+        <a href="/en/">Home</a>
+        <a href="/en/books/">Books</a>
+        <a href="/en/workshops/">Workshops</a>
+        <a href="/en/ikigai/">Ikigai</a>
+        <a href="/en/what-is-ikigaier/">What is ikigaier</a>
+        <a href="/en/blog/" aria-current="page">Blog</a>
+        <a href="/en/manel-rueda/">About</a>
+        <a href="https://app.ikigaier.com/en/login">Log in</a>
+        <a href="/en/ikigai-test/" class="nav-destacado">Free ikigai test</a>
+        <a href="/es/blog/sentido-de-la-vida-camino/" hreflang="es" lang="es" class="nav-idioma" title="Castellano" aria-label="Castellano"><span class="nav-idioma-corto" aria-hidden="true">ES</span><span class="nav-idioma-largo">Castellano</span></a>
+        <a href="/ca/blog/sentit-de-la-vida-cami/" hreflang="ca" lang="ca" class="nav-idioma" title="Català" aria-label="Català"><span class="nav-idioma-corto" aria-hidden="true">CA</span><span class="nav-idioma-largo">Català</span></a>
+      </nav>
+</div>
+<div class="nav-overlay" id="nav-overlay"></div>
+</header>
+<nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/en/">Home</a><span aria-hidden="true">›</span><a href="/en/blog/">Blog</a><span aria-hidden="true">›</span><span>The search for meaning is a path</span>
+  </nav>
+
+  <main id="contenido">
+    <article class="article-wrap">
+
+      <header class="article-head">
+        <h1>The search for meaning is a path: what I call ikigaier</h1>
+        <p class="article-standfirst">For years I thought the meaning of life was something you found once and for all. Now I see it as a path you walk day by day. The person who walks it is what I call an ikigaier.</p>
+        <div class="article-byline">
+          <span class="author"><a href="/en/manel-rueda/">Manel Rueda</a></span>
+          <span class="role">Author and creator of ikigaier</span>
+          <time datetime="2026-11-29">29 November 2026</time>
+        </div>
+      </header>
+
+      <div class="prose">
+
+        <p>For a long time I thought the meaning of life was something you found, the way you find your keys down the back of the sofa. You look, it turns up, and you stop looking.</p>
+
+        <p>That idea fell apart about ten years ago, one morning in Querétaro. I had achieved almost everything I had set out to do. If meaning were an object, it should have been in my pocket by then. And yet the sums didn’t add up.</p>
+
+        <h2 id="diagram">What the diagram implies without saying it</h2>
+
+        <p>The <a href="/en/blog/ikigai-diagram/">four-circle drawing</a> has a problem that lies not in what it says but in what it implies. It puts a point in the middle, and a point is somewhere you arrive. You get there, you stay, and that’s that.</p>
+
+        <p>In Japanese, <a href="/en/blog/ikigai-meaning/">ikigai is an ordinary word</a>. People use it for small things: a grandchild, a vegetable patch, the work of each morning. And those things change over a lifetime. What held you up at thirty may not hold you up at fifty, and that doesn’t mean you got it wrong.</p>
+
+        <h2 id="ikigaier">Why I called it ikigaier</h2>
+
+        <p>The Japanese word is ikigai; the person who walks it is an <a href="/en/what-is-ikigaier/">ikigaier</a>. I chose the name because I needed a word for the person on the path, not for the destination.</p>
+
+        <p>The path has two sides worth carrying together. One is what you do, what you build and contribute: active ikigai. The other is how you live it, where you do it from: conscious ikigai. There are seasons when you lean more on one than the other. Walking the path means noticing when they have drifted apart and bringing them back together.</p>
+
+        <h2 id="walking">How you know you are walking it</h2>
+
+        <p>There is no grand sign. I notice it in that I realise sooner. I used to take years to see that I had drifted away from myself. Now I sometimes see it within a week, sometimes within an afternoon. And I come back sooner.</p>
+
+        <p>In the <a href="/en/workshops/">workshops</a> we work on it with simple gestures: stopping and listening, looking at where you have drifted from yourself, recognising the masks you wear, coming down from your head into your body, and choosing a first step. None of them is done once and finished. That is why I speak of a path.</p>
+
+        <h2 id="origin">The path began before the word</h2>
+
+        <p>Looking back, I find it long before I had heard of ikigai. As a boy, in the summers in my family’s village in Andalusia, I set up what we called the school of the duro in the attic room of my grandparents’ house. I gave lessons and charged a duro, a five-peseta coin, a day. It was my version of the penny school my father had told me about.</p>
+
+        <p>I didn’t know it had a name. Today I see it as the origin of my ikigai: explaining things so they become easy, and sharing them. Many years later I am still doing the same, with other tools.</p>
+
+        <h2 id="preguntas">Frequently asked questions</h2>
+        <div class="faq">
+          <div class="faq-item">
+            <h3>Is ikigaier the same as ikigai?</h3>
+            <p>No. ikigai is a Japanese word. ikigaier is the name I give to the person who walks the path of bringing what they do together with how they live it.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Do you find your ikigai once and for all?</h3>
+            <p>In my experience, no. It changes over a lifetime, and you work on it by looking at it again.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Where do I start?</h3>
+            <p>With the free ikigai test. It tells you what holds you up right now and what deserves your attention.</p>
+          </div>
+        </div>
+
+        <aside class="sigue-leyendo" aria-label="Keep reading">
+          <p class="sigue-etiqueta">Keep reading</p>
+          <ul>
+            <li><a href="/en/what-is-ikigaier/">What is ikigaier</a></li>
+            <li><a href="/en/blog/ikigai-diagram/">Ikigai diagram: what it is and where it came from</a></li>
+            <li><a href="/en/blog/ikigai-meaning/">Ikigai: meaning of the Japanese word</a></li>
+          </ul>
+        </aside>
+
+        <div class="programa-bloque">
+          <p class="programa-etiqueta">Ikigai test · free</p>
+          <h3>Is what’s missing in what you do, or in how you live it?</h3>
+          <p>The ikigaier test tells you in 16 questions: what holds you up, what needs your attention and an exercise for your week. When you finish, if you like, you can carry on with a month of exercises: two emails a week for four weeks, plus welcome and closing emails, free.</p>
+          <a href="/en/ikigai-test/" class="btn btn-primary">Take the ikigai test →</a>
+          <p class="programa-nota">Free · no sign-up · about ten minutes</p>
+        </div>
+
+      </div>
+    </article>
+  </main>
+
+<footer class="site-footer">
+<picture>
+<source srcset="/assets/images/ikionda-separador-300.webp" type="image/webp">
+<img class="footer-ikionda" src="/assets/images/ikionda-separador-300.png" alt="ikigaier wave" width="150" height="113" aria-hidden="true" decoding="async">
+</picture>
+<p>ikigaier · Manel Rueda · 2026</p>
+<p class="footer-legal"><a href="/en/privacy/">Privacy policy</a> · <a href="/en/cookies/">Cookie policy</a> · <button type="button" class="iki-cookies-config" data-cookies-config>Cookie settings</button></p>
+<a class="footer-link-back" href="https://manelrueda.com" target="_blank" rel="me noopener">← back to manelrueda.com</a>
+</footer>
+<script src="/assets/js/main.js?v=2" defer=""></script>
+<script src="/assets/js/guia.js?v=9" defer></script>
+  <script src="/assets/js/cookies.js?v=2" defer></script>
+</body>
+</html>
