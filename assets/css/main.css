@@ -517,9 +517,9 @@ img {
 }
 
 .footer-ikionda {
-  width: 150px;
+  width: 180px;
   height: auto;
-  opacity: 0.35;
+  opacity: 1;
   display: block;
   margin: 0 auto 1.2rem;
 }
@@ -745,9 +745,9 @@ img {
 
 .section-divider img {
   display: inline-block;
-  width: 150px;
+  width: 180px;
   height: auto;
-  opacity: 0.25;
+  opacity: 1;
 }
 
 /* ============================================
