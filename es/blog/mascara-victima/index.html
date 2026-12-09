@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Analítica con consentimiento: Google Analytics y GTM solo se cargan si la
+     persona acepta en el aviso de cookies (/assets/js/cookies.js) -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+window.ikiCargarAnalitica=function(){
+  if(window.ikiAnaliticaCargada)return;window.ikiAnaliticaCargada=true;
+  gtag('consent','update',{analytics_storage:'granted'});
+  gtag('js',new Date());gtag('config','G-T2ZZKZFLHH');
+  dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+  ['https://www.googletagmanager.com/gtag/js?id=G-T2ZZKZFLHH','https://www.googletagmanager.com/gtm.js?id=GTM-K7BXTLDM'].forEach(function(u){
+    var s=document.createElement('script');s.async=true;s.src=u;document.head.appendChild(s);});
+};
+try{var c=JSON.parse(localStorage.getItem('iki-cookies')||'null');
+  if(c&&c.e==='si'&&Date.now()-c.t<31536000000)ikiCargarAnalitica();}catch(e){}
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FDFBF7">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="description" content="La Víctima no dice «soy víctima»: dice «no depende de mí». De qué miedo nace, cómo reconocerla y por qué un 1 % de poder basta para empezar a moverte.">
+  <title>Máscara víctima: el miedo a asumir tu poder · ikigaier</title>
+  <link rel="canonical" href="https://www.ikigaier.com/es/blog/mascara-victima/">
+  <link rel="alternate" hreflang="es" href="https://www.ikigaier.com/es/blog/mascara-victima/">
+  <link rel="alternate" hreflang="x-default" href="https://www.ikigaier.com/es/blog/mascara-victima/">
+
+  <link rel="icon" type="image/png" sizes="any" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+  <link rel="manifest" href="/assets/site.webmanifest">
+
+  <meta property="og:site_name" content="ikigaier">
+
+
+
+  <meta property="og:title" content="La máscara Víctima: el miedo a asumir tu propio poder">
+  <meta property="og:description" content="La Víctima no dice «soy víctima»: dice «no depende de mí». De qué miedo nace, cómo reconocerla y por qué un 1 % de poder basta para empezar a moverte.">
+  <meta property="og:url" content="https://www.ikigaier.com/es/blog/mascara-victima/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://www.ikigaier.com/assets/images/og-image.png?v=2">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ikigaier · El ikigai que no te contaron · por Manel Rueda">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="La máscara Víctima: el miedo a asumir tu propio poder">
+  <meta name="twitter:description" content="La Víctima no dice «soy víctima»: dice «no depende de mí». De qué miedo nace, cómo reconocerla y por qué un 1 % de poder basta para empezar a moverte.">
+  <meta name="twitter:image" content="https://www.ikigaier.com/assets/images/og-image.png?v=2">
+  <meta name="twitter:image:alt" content="ikigaier · El ikigai que no te contaron · por Manel Rueda">
+
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  <link rel="stylesheet" href="/assets/css/main.css?v=16">
+  <link rel="stylesheet" href="/assets/css/talleres.css?v=2">
+  <link rel="stylesheet" href="/assets/css/article.css?v=6">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.ikigaier.com/#website",
+      "url": "https://www.ikigaier.com/",
+      "name": "ikigaier",
+      "inLanguage": "es",
+      "publisher": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "description": "Proyecto editorial de Manel Rueda sobre el ikigai consciente: libros, test de ikigai gratuito, talleres y blog.",
+      "potentialAction": {
+        "@type": "ReadAction",
+        "target": "https://www.ikigaier.com/es/blog/"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.ikigaier.com/#organization",
+      "name": "ikigaier",
+      "url": "https://www.ikigaier.com/",
+      "logo": "https://www.ikigaier.com/assets/images/logo-ikigaier-bicolor.png?v=11",
+      "founder": {
+        "@id": "https://www.ikigaier.com/#person"
+      },
+      "description": "ikigaier es el enfoque sobre el ikigai creado por Manel Rueda. Une el ikigai activo (lo que haces y aportas) con el ikigai consciente (cómo lo vives). Libros, test de ikigai gratuito, talleres y newsletter.",
+      "sameAs": [
+        "https://manelrueda.com",
+        "https://ikigaier.substack.com",
+        "https://substack.com/@manelrueda",
+        "https://www.instagram.com/manel_rueda/",
+        "https://www.tiktok.com/@manelbcn68",
+        "https://www.amazon.es/stores/Manel-Rueda/author/B0GX5X8QX7"
+      ],
+      "email": "hola@ikigaier.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "información",
+        "email": "hola@ikigaier.com",
+        "availableLanguage": [
+          "es",
+          "ca",
+          "en"
+        ]
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ES"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.ikigaier.com/#person",
+      "name": "Manel Rueda",
+      "url": "https://www.ikigaier.com/es/manel-rueda/",
+      "image": "https://www.ikigaier.com/assets/images/manel-rueda.jpg?v=3",
+      "jobTitle": "Autor",
+      "sameAs": [
+        "https://manelrueda.com",
+        "https://ikigaier.substack.com",
+        "https://substack.com/@manelrueda",
+        "https://www.instagram.com/manel_rueda/",
+        "https://www.amazon.es/stores/Manel-Rueda/author/B0GX5X8QX7"
+      ],
+      "description": "Autor y creador de ikigaier. Escribe sobre el ikigai consciente y la unión del hacer y el ser.",
+      "worksFor": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ES"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "información",
+        "email": "hola@ikigaier.com"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.ikigaier.com/es/blog/mascara-victima/#article",
+      "isPartOf": {
+        "@id": "https://www.ikigaier.com/#website"
+      },
+      "mainEntityOfPage": "https://www.ikigaier.com/es/blog/mascara-victima/",
+      "headline": "La máscara Víctima: el miedo a asumir tu propio poder",
+      "description": "La Víctima no dice «soy víctima»: dice «no depende de mí». De qué miedo nace, cómo reconocerla y por qué un 1 % de poder basta para empezar a moverte.",
+      "inLanguage": "es",
+      "image": "https://www.ikigaier.com/assets/images/og-image.png?v=2",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "articleSection": "Máscaras",
+      "author": {
+        "@id": "https://www.ikigaier.com/#person"
+      },
+      "publisher": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "about": [{"@type": "Thing", "name": "Máscaras del ego"}, {"@type": "Thing", "name": "Mentalidad de víctima"}]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.ikigaier.com/es/blog/mascara-victima/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.ikigaier.com/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.ikigaier.com/es/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "La máscara Víctima",
+          "item": "https://www.ikigaier.com/es/blog/mascara-victima/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.ikigaier.com/es/blog/mascara-victima/#faq",
+  "mainEntity": [
+      {
+          "@type": "Question",
+          "name": "¿Qué es la máscara Víctima?",
+          "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Es la máscara de quien vive la vida como algo que le pasa. No se presenta como queja: habla con frases razonables como «no depende de mí», «yo es que soy así» o «con esta situación no se puede», y así justifica no moverse."
+          }
+      },
+      {
+          "@type": "Question",
+          "name": "¿De qué miedo nace?",
+          "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Del miedo a asumir tu propio poder. Si algo depende de ti, tienes que decidir, y decidir implica arriesgarte, equivocarte y no tener a nadie a quien señalar si sale mal."
+          }
+      },
+      {
+          "@type": "Question",
+          "name": "¿Cómo se afloja?",
+          "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Buscando un 1 % de poder. Una pregunta pequeña: de todo esto, ¿qué puedo hacer hoy que dependa solo de mí? Puede ser una llamada, un correo o un primer paso mínimo. Sin positivismo forzado y sin culpa."
+          }
+      }
+  ]
+}
+</script>
+</head>
+<body>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="/es/" class="site-header-logo" aria-label="ikigaier · Inicio">
+        <img src="/assets/images/logo-ikigaier-bicolor-600.webp" srcset="/assets/images/logo-ikigaier-bicolor-400.webp 400w, /assets/images/logo-ikigaier-bicolor-600.webp 600w" sizes="(max-width: 760px) 193px, 293px" alt="ikigaier" width="293" height="92" fetchpriority="high">
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-header-nav" id="nav-links" aria-label="Navegación principal">
+        <a href="/es/">Inicio</a>
+        <a href="/es/libros/">Libros</a>
+        <a href="/es/talleres/">Talleres</a>
+        <a href="/es/ikigai/">Ikigai</a>
+        <a href="/es/que-es-ikigaier/">Qué es ikigaier</a>
+        <a href="/es/blog/" aria-current="page">Blog</a>
+        <a href="/es/manel-rueda/">Sobre mí</a>
+        <a href="https://app.ikigaier.com/es/login">Entrar</a>
+        <a href="/es/test-de-ikigai/" class="nav-destacado">Test ikigai gratis</a>
+      </nav>
+    </div>
+    <div class="nav-overlay" id="nav-overlay"></div>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Migas de pan">
+    <a href="/es/">Inicio</a><span aria-hidden="true">›</span><a href="/es/blog/">Blog</a><span aria-hidden="true">›</span><span>La máscara Víctima</span>
+  </nav>
+
+  <main id="contenido">
+    <article class="article-wrap">
+
+      <header class="article-head">
+        <h1>La máscara Víctima: el miedo a asumir tu propio poder</h1>
+        <p class="article-standfirst">Qué es, cómo se reconoce y por qué se esconde tan bien detrás de argumentos razonables.</p>
+        <div class="article-byline">
+          <span class="author"><a href="/es/manel-rueda/">Manel Rueda</a></span>
+          <span class="role">Autor y creador de ikigaier</span>
+          <time datetime="2026-12-09">9 de diciembre de 2026</time>
+        </div>
+      </header>
+
+
+      <div class="prose">
+
+        <p>La Víctima es la máscara que convierte la vida en algo que te pasa a ti. Es la sexta de las <a href="/es/blog/mascaras-del-ego/">siete máscaras del ego</a>, y una de las más incómodas de mirar, porque nadie quiere verse como alguien que se rinde o se queja. Por eso casi nunca se presenta así. No te dice «soy víctima». Te dice «no depende de ti», «no puedes hacer nada», «no es tu culpa». Suena comprensivo, incluso justo.</p>
+
+        <h2 id="como-se-reconoce">Cómo se reconoce</h2>
+
+        <p>La Víctima tiene un talento especial para justificar la inacción con argumentos bastante razonables. Y ahí está la trampa: muchas veces los argumentos son ciertos. Lo que falla es lo que se hace con ellos.</p>
+
+        <p>Algunas señales bastante habituales:</p>
+
+        <ul>
+          <li>Te oyes explicando por qué no puedes más que buscando cómo podrías.</li>
+          <li>Hablas más de problemas que de pasos.</li>
+          <li>Sientes que tu energía depende de factores externos.</li>
+          <li>Te cuesta ver tu parte en un conflicto o en un bloqueo.</li>
+          <li>Repites frases como «yo es que soy así», «es lo que hay» o «cuando tenga tiempo ya lo haré».</li>
+        </ul>
+
+        <h2 id="el-miedo">El miedo que hay debajo</h2>
+
+        <p>Debajo de la Víctima hay miedo a asumir tu propio poder. Suena raro, porque quién va a tener miedo de poder. Pero si algo depende de ti, tienes que decidir. Y decidir implica arriesgarte, equivocarte, reparar y aprender. Si sale mal, ya no queda nadie a quien señalar. Es mucho más cómodo pensar que las circunstancias no te dejan, que los demás no cambian o que la vida no acompaña.</p>
+
+        <p>Debajo no hay falta de capacidad. Hay miedo a moverse. La Víctima no te protege del dolor, te protege del movimiento: te deja en un sitio conocido donde no duele, porque no pasa nada.</p>
+
+        <h2 id="donde-aparece">Dónde suele aparecer</h2>
+
+        <p>Rara vez en grandes tragedias. Aparece en las cosas pequeñas del día a día: el proyecto que no arranca «porque no me dejan», aunque nunca lo pediste; la conversación pendiente que aplazas porque «con esta persona no se puede»; lo que das por imposible sin haberlo comprobado.</p>
+
+        <p>También en el trabajo, cuando la explicación ya está preparada antes de que algo salga mal: el jefe que no te ve, el mercado, el punto de partida. Algo de verdad habrá en todo eso. Pero mientras la culpa la tenga otro, también es otro quien tiene que arreglarlo.</p>
+
+        <h2 id="lo-que-cuesta">Lo que cuesta</h2>
+
+        <p>El ikigai necesita agencia: la certeza íntima de que puedes influir en tu vida, aunque sea en un 1 %. La Víctima te quita el volante y te deja en el asiento de atrás. Y cuanto más se pospone, más pesa todo y más crece la sensación de que ya es tarde para cambiar algo.</p>
+
+        <h2 id="aflojarla">Cómo aflojarla</h2>
+
+        <p>Aquí no funciona el positivismo forzado ni la culpa. Lo que funciona es encontrar un 1 % de poder. Una pregunta pequeña: de todo esto, ¿qué puedo hacer hoy que dependa solo de mí? Puede ser una llamada que parece absurda, un correo, pedir algo que dabas por denegado. Ese 1 % es la grieta por donde se cuela todo lo demás.</p>
+
+        <p>Un ejercicio sencillo para esta semana: elige algo que llevas tiempo dando por imposible y da un paso concreto, aunque sea mínimo. Mañana, no «algún día». Después apunta cómo te sentiste antes y después.</p>
+
+        <h2 id="cuando-no-depende">Cuando de verdad no depende de ti</h2>
+
+        <p>Hay cosas que no dependen de uno, y decirle a quien lo está pasando mal que espabile es una falta de respeto. Esta máscara no tiene nada que ver con las situaciones realmente difíciles. Habla de lo otro: de lo que damos por perdido sin haber llamado.</p>
+
+        <h2 id="para-seguir">Para seguir</h2>
+
+        <p>La anterior de la serie es <a href="/es/blog/mascara-complaciente/">la Complaciente</a>, que nace del miedo al rechazo. La siguiente será la Impostora. En la newsletter voy escribiendo una carta por máscara, en primera persona: aquí tienes <a href="https://ikigaier.substack.com/p/mascara-6-de-7-la-victima" target="_blank" rel="noopener">la carta de la Víctima</a>, dentro de <a href="https://ikigaier.substack.com/p/siete-mascaras-para-volver" target="_blank" rel="noopener">Siete máscaras para volver</a>.</p>
+
+        <h2 id="preguntas">Preguntas frecuentes</h2>
+        <div class="faq">
+          <div class="faq-item">
+            <h3>¿Qué es la máscara Víctima?</h3>
+            <p>Es la máscara de quien vive la vida como algo que le pasa. No se presenta como queja: habla con frases razonables como «no depende de mí», «yo es que soy así» o «con esta situación no se puede», y así justifica no moverse.</p>
+          </div>
+          <div class="faq-item">
+            <h3>¿De qué miedo nace?</h3>
+            <p>Del miedo a asumir tu propio poder. Si algo depende de ti, tienes que decidir, y decidir implica arriesgarte, equivocarte y no tener a nadie a quien señalar si sale mal.</p>
+          </div>
+          <div class="faq-item">
+            <h3>¿Cómo se afloja?</h3>
+            <p>Buscando un 1 % de poder. Una pregunta pequeña: de todo esto, ¿qué puedo hacer hoy que dependa solo de mí? Puede ser una llamada, un correo o un primer paso mínimo. Sin positivismo forzado y sin culpa.</p>
+          </div>
+        </div>
+
+        <aside class="sigue-leyendo" aria-label="Sigue leyendo">
+          <p class="sigue-etiqueta">Sigue leyendo</p>
+          <ul>
+            <li><a href="/es/blog/mascaras-del-ego/">Las máscaras del ego: las siete y el miedo que esconden</a></li>
+            <li><a href="/es/blog/mascara-complaciente/">Máscara complaciente: el miedo al rechazo</a></li>
+            <li><a href="/es/blog/mascara-exigente/">Máscara exigente: el miedo a no estar a la altura</a></li>
+          </ul>
+        </aside>
+
+        <div class="programa-bloque">
+          <p class="programa-etiqueta">Test de ikigai · gratis</p>
+          <h3>¿Lo que te falta está en lo que haces o en cómo lo vives?</h3>
+          <p>El test ikigaier te lo dice en 16 preguntas: qué te sostiene, qué pide tu atención y un ejercicio para tu semana. Al terminar, si quieres, puedes seguir con un mes de ejercicios: dos correos por semana durante cuatro semanas, más bienvenida y cierre, gratis.</p>
+          <a href="/es/test-de-ikigai/" class="btn btn-primary">Hacer el test de ikigai →</a>
+          <p class="programa-nota">Gratis · sin registro · unos diez minutos</p>
+        </div>
+
+        <h2 id="fuentes">Fuentes</h2>
+
+        <div class="fuentes">
+          <ol>
+            <li>Rueda, Manel. <em>El ikigai que no te contaron</em>, capítulo 3, «El ego y las máscaras».</li>
+            <li>Rueda, Manel. <em>Camina sin separarte de ti</em>, sección «Máscaras y miedo».</li>
+          </ol>
+          <p class="nota-editorial">Las siete máscaras son una elaboración propia de la práctica ikigaier, desarrollada en <em>El ikigai que no te contaron</em> (capítulo 3) y <em>Camina sin separarte de ti</em>. No es un diagnóstico ni sustituye la ayuda de un profesional. Última actualización: 9 de diciembre de 2026.</p>
+        </div>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <picture>
+      <source srcset="/assets/images/bigote-separador-300.webp?v=2" type="image/webp">
+      <img class="footer-ikionda" src="/assets/images/bigote-separador-300.png?v=2" alt="Bigote de ikigaier" width="180" height="135" aria-hidden="true" decoding="async">
+    </picture>
+    <p>ikigaier · Manel Rueda · 2026</p>
+    <p class="footer-legal"><a href="/es/privacidad/">Política de privacidad</a> · <a href="/es/cookies/">Política de cookies</a> · <button type="button" class="iki-cookies-config" data-cookies-config>Configurar cookies</button></p>
+    <a class="footer-link-back" href="https://manelrueda.com" target="_blank" rel="me noopener">← volver a manelrueda.com</a>
+  </footer>
+
+  <script src="/assets/js/main.js?v=2" defer></script>
+<script src="/assets/js/guia.js?v=9" defer></script>
+  <script src="/assets/js/cookies.js?v=2" defer></script>
+</body>
+</html>
