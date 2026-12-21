@@ -27,7 +27,7 @@
     { id: 'amas', cx: 300, cy: 250, nombre: 'Lo que amas', lx: 300, ly: 150, tx: 300, ty: 176, ancho: 18 },
     { id: 'bueno', cx: 195, cy: 365, nombre: ['En lo que', 'eres bueno'], lx: 120, ly: 322, tx: 118, ty: 372, ancho: 14 },
     { id: 'mundo', cx: 405, cy: 365, nombre: ['Lo que el', 'mundo necesita'], lx: 478, ly: 322, tx: 482, ty: 372, ancho: 14 },
-    { id: 'pagan', cx: 300, cy: 480, nombre: ['Por lo que', 'te pagan'], lx: 300, ly: 576, tx: 300, ty: 496, ancho: 20 }
+    { id: 'pagan', cx: 300, cy: 480, nombre: ['Por lo que', 'te pagan'], lx: 300, ly: 576, tx: 300, ty: 505, ancho: 20 }
   ];
   var R = 135;
   var ZONAS = {
@@ -63,6 +63,17 @@
       lineas[maxLineas - 1] = lineas[maxLineas - 1].replace(/.?$/, '…');
     }
     return lineas;
+  }
+
+  // Si no cabe a tamaño normal, letra algo menor y una línea más: nadie
+  // debería ver cortado lo que ha escrito.
+  function encajar(texto, ancho, max, estilo) {
+    var normal = partir(texto, ancho, 99);
+    if (normal.length <= max) return { textos: normal, estilo: estilo };
+    return {
+      textos: partir(texto, Math.round(ancho * 1.2), max + 1),
+      estilo: Object.assign({}, estilo, { tam: estilo.tam * 0.86, salto: Math.round(estilo.salto * 0.82) })
+    };
   }
 
   function lineas(g, textos, x, y, estilo) {
@@ -107,7 +118,8 @@
       lineas(g, nombre, c.lx, c.ly, { familia: SERIF, tam: nombre.length > 1 ? 14 : 15, color: COLOR.tinta, salto: 16 });
       var texto = v[c.id];
       if (texto.trim()) {
-        lineas(g, partir(texto, c.ancho, 4), c.tx, c.ty, { familia: SANS, tam: 12, color: COLOR.tinta, salto: 15 });
+        var r = encajar(texto, c.ancho, 4, { familia: SANS, tam: 12, color: COLOR.tinta, salto: 15 });
+        lineas(g, r.textos, c.tx, c.ty, r.estilo);
       }
       svg.appendChild(g);
     });
@@ -116,8 +128,8 @@
     svg.appendChild(el('text', { x: 62, y: 684, 'font-family': SERIF, 'font-size': 18, fill: COLOR.tinta }, 'La mitad que le falta al diagrama'));
     var zonaTxt = v.zona ? 'En piloto automático: ' + ZONAS[v.zona].nombre + '.' : 'En piloto automático: (sin marcar)';
     svg.appendChild(el('text', { x: 62, y: 712, 'font-family': SANS, 'font-size': 12, fill: COLOR.apoyo }, zonaTxt));
-    var dec = v.decision.trim() ? partir(v.decision, 70, 4) : ['Una decisión pequeña de esta semana en la que no fui yo:'];
-    lineas(svg, dec, 62, 738, { familia: SANS, tam: 13, color: v.decision.trim() ? COLOR.tinta : COLOR.apoyo, salto: 18, ancla: 'start' });
+    var dec = encajar(v.decision.trim() || 'Una decisión pequeña de esta semana en la que no fui yo:', 70, 4, { familia: SANS, tam: 13, color: v.decision.trim() ? COLOR.tinta : COLOR.apoyo, salto: 18, ancla: 'start' });
+    lineas(svg, dec.textos, 62, 738, dec.estilo);
 
     svg.appendChild(el('text', { x: 40, y: 840, 'font-family': SANS, 'font-size': 9, 'letter-spacing': 1.5, fill: COLOR.apoyo }, 'PLANTILLA IKIGAI · IKIGAIER · WWW.IKIGAIER.COM'));
 
@@ -220,6 +232,9 @@
 
   var bBorrar = raiz.querySelector('[data-accion="borrar"]');
   if (bBorrar) bBorrar.addEventListener('click', function () {
+    var v = valores();
+    var escrito = Object.keys(v).some(function (k) { return v[k].trim(); });
+    if (escrito && !window.confirm('Se borrará lo que has escrito. ¿Empezar en blanco?')) return;
     for (var k in campos) if (campos[k]) campos[k].value = '';
     zonas.forEach(function (z) { z.checked = false; });
     try { localStorage.removeItem(CLAVE); } catch (e) { /* ignorar */ }
