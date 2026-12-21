@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<!-- Analítica con consentimiento: Google Analytics y GTM solo se cargan si la
+     persona acepta en el aviso de cookies (/assets/js/cookies.js) -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+window.ikiCargarAnalitica=function(){
+  if(window.ikiAnaliticaCargada)return;window.ikiAnaliticaCargada=true;
+  gtag('consent','update',{analytics_storage:'granted'});
+  gtag('js',new Date());gtag('config','G-T2ZZKZFLHH');
+  dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+  ['https://www.googletagmanager.com/gtag/js?id=G-T2ZZKZFLHH','https://www.googletagmanager.com/gtm.js?id=GTM-K7BXTLDM'].forEach(function(u){
+    var s=document.createElement('script');s.async=true;s.src=u;document.head.appendChild(s);});
+};
+try{var c=JSON.parse(localStorage.getItem('iki-cookies')||'null');
+  if(c&&c.e==='si'&&Date.now()-c.t<31536000000)ikiCargarAnalitica();}catch(e){}
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FDFBF7">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="description" content="A blank ikigai template to fill in online, right here, or print as a PDF. The four circles, one question for each and the half that usually gets left out. Free.">
+<title>Blank ikigai template to fill in online (free) · ikigaier</title>
+  <link rel="canonical" href="https://www.ikigaier.com/en/blog/ikigai-template/">
+  <link rel="alternate" hreflang="es" href="https://www.ikigaier.com/es/blog/plantilla-ikigai/">
+  <link rel="alternate" hreflang="ca" href="https://www.ikigaier.com/ca/blog/plantilla-ikigai/">
+  <link rel="alternate" hreflang="en" href="https://www.ikigaier.com/en/blog/ikigai-template/">
+  <link rel="alternate" hreflang="x-default" href="https://www.ikigaier.com/es/blog/plantilla-ikigai/">
+<link rel="icon" type="image/png" sizes="any" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="manifest" href="/assets/site.webmanifest">
+<meta property="og:site_name" content="ikigaier">
+<meta property="og:locale:alternate" content="ca_ES">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:title" content="Blank ikigai template to fill in online or print">
+<meta property="og:description" content="One sheet with the four circles, a question for each and the half they are missing: where you do things from. Fill it in online, right here, or print the PDF.">
+<meta property="og:url" content="https://www.ikigaier.com/en/blog/ikigai-template/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://www.ikigaier.com/assets/images/og-ikigai-template.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ikigaier’s ikigai template on one sheet, with the four-circle diagram">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blank ikigai template to fill in online or print">
+<meta name="twitter:description" content="One sheet with the four circles, a question for each and the half they are missing: where you do things from. Fill it in online, right here, or print the PDF.">
+<meta name="twitter:image" content="https://www.ikigaier.com/assets/images/og-ikigai-template.png">
+<meta name="twitter:image:alt" content="ikigaier’s ikigai template on one sheet, with the four-circle diagram">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css?v=16">
+<link rel="stylesheet" href="/assets/css/talleres.css?v=2">
+<link rel="stylesheet" href="/assets/css/article.css?v=6">
+<link rel="stylesheet" href="/assets/css/plantilla.css?v=2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.ikigaier.com/#website",
+      "url": "https://www.ikigaier.com/",
+      "name": "ikigaier",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "description": "Manel Rueda’s editorial project on conscious ikigai: books, a free ikigai test, workshops and a blog.",
+      "potentialAction": {
+        "@type": "ReadAction",
+        "target": "https://www.ikigaier.com/en/blog/"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.ikigaier.com/#organization",
+      "name": "ikigaier",
+      "url": "https://www.ikigaier.com/",
+      "logo": "https://www.ikigaier.com/assets/images/logo-ikigaier-bicolor.png?v=11",
+      "founder": {
+        "@id": "https://www.ikigaier.com/#person"
+      },
+      "description": "ikigaier is the approach to ikigai created by Manel Rueda. It brings together active ikigai (what you do and contribute) and conscious ikigai (how you live it). Books, a free ikigai test, workshops and a newsletter.",
+      "sameAs": [
+        "https://manelrueda.com",
+        "https://ikigaier.substack.com",
+        "https://substack.com/@manelrueda",
+        "https://www.instagram.com/manel_rueda/",
+        "https://www.tiktok.com/@manelbcn68",
+        "https://www.amazon.es/stores/Manel-Rueda/author/B0GX5X8QX7"
+      ],
+      "email": "hola@ikigaier.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "general enquiries",
+        "email": "hola@ikigaier.com",
+        "availableLanguage": [
+          "es",
+          "ca",
+          "en"
+        ]
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ES"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.ikigaier.com/#person",
+      "name": "Manel Rueda",
+      "url": "https://www.ikigaier.com/en/manel-rueda/",
+      "image": "https://www.ikigaier.com/assets/images/manel-rueda.jpg?v=3",
+      "jobTitle": "Author",
+      "sameAs": [
+        "https://manelrueda.com",
+        "https://ikigaier.substack.com",
+        "https://substack.com/@manelrueda",
+        "https://www.instagram.com/manel_rueda/",
+        "https://www.amazon.es/stores/Manel-Rueda/author/B0GX5X8QX7"
+      ],
+      "description": "Author and creator of ikigaier. He writes about conscious ikigai and bringing doing and being together.",
+      "worksFor": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ES"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "general enquiries",
+        "email": "hola@ikigaier.com"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.ikigaier.com/en/blog/ikigai-template/#article",
+      "isPartOf": {
+        "@id": "https://www.ikigaier.com/#website"
+      },
+      "mainEntityOfPage": "https://www.ikigaier.com/en/blog/ikigai-template/",
+      "headline": "Blank ikigai template to fill in online or print",
+      "description": "One sheet with the four circles, a question for each and the half they are missing: where you do things from. Fill it in online, right here, or print the PDF.",
+      "inLanguage": "en",
+      "image": "https://www.ikigaier.com/assets/images/og-ikigai-template.png",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "articleSection": "Ikigai template",
+      "author": {
+        "@id": "https://www.ikigaier.com/#person"
+      },
+      "publisher": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Ikigai"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ikigai template"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.ikigaier.com/en/blog/ikigai-template/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ikigaier.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.ikigaier.com/en/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ikigai template",
+          "item": "https://www.ikigaier.com/en/blog/ikigai-template/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.ikigaier.com/en/blog/ikigai-template/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where can I download a free ikigai template?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On this page, with no sign-up. You can fill it in online right here, or download it as a PDF: one blank A4 sheet, ready to print."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I fill in the ikigai template on my phone or computer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, on this page: you write in each circle, see your diagram drawn and save it as an image or a PDF. There is nothing to download and no sign-up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you fill in an ikigai template?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Online or in pencil, with your calendar in front of you. Answer the four questions about your last week first, then move on to the diagram, and leave the box at the bottom for last."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is different about this template?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Besides the four circles, it has a box for looking at where you do things from: conscious ikigai. That part is ikigaier’s own."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do I do after filling in the template?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Look at where your answers cross and which area you live on autopilot. If you want to give it some time, “A month getting to know your ikigai” is a free four-week programme, with two emails a week and one exercise each time."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Skip to content</a>
+<header class="site-header">
+<div class="site-header-inner">
+<a href="/en/" class="site-header-logo" aria-label="ikigaier · Home">
+<img src="/assets/images/logo-ikigaier-bicolor-600.webp" srcset="/assets/images/logo-ikigaier-bicolor-400.webp 400w, /assets/images/logo-ikigaier-bicolor-600.webp 600w" sizes="(max-width: 760px) 193px, 293px" alt="ikigaier" width="293" height="92" fetchpriority="high">
+</a>
+<button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<nav class="site-header-nav" id="nav-links" aria-label="Main navigation">
+        <a href="/en/">Home</a>
+        <a href="/en/books/">Books</a>
+        <a href="/en/workshops/">Workshops</a>
+        <a href="/en/ikigai/">Ikigai</a>
+        <a href="/en/what-is-ikigaier/">What is ikigaier</a>
+        <a href="/en/blog/" aria-current="page">Blog</a>
+        <a href="/en/manel-rueda/">About</a>
+        <a href="https://app.ikigaier.com/en/login">Log in</a>
+        <a href="/en/ikigai-test/" class="nav-destacado">Free ikigai test</a>
+        <a href="/es/blog/plantilla-ikigai/" hreflang="es" lang="es" class="nav-idioma" title="Castellano" aria-label="Castellano"><span class="nav-idioma-corto" aria-hidden="true">ES</span><span class="nav-idioma-largo">Castellano</span></a>
+        <a href="/ca/blog/plantilla-ikigai/" hreflang="ca" lang="ca" class="nav-idioma" title="Català" aria-label="Català"><span class="nav-idioma-corto" aria-hidden="true">CA</span><span class="nav-idioma-largo">Català</span></a>
+      </nav>
+</div>
+<div class="nav-overlay" id="nav-overlay"></div>
+</header>
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="/en/">Home</a><span aria-hidden="true">›</span><a href="/en/blog/">Blog</a><span aria-hidden="true">›</span><span>Ikigai template</span>
+</nav>
+<main id="contenido">
+<article class="article-wrap">
+<header class="article-head">
+<h1>Blank ikigai template: the complete version, to fill in online or print</h1>
+<p class="article-standfirst">One sheet with the four circles, a question for each, and what the diagram doesn’t look at: where you do things from. Fill it in right here, or print it.</p>
+<p class="plantilla-atajo"><a class="btn btn-primary" href="#plantilla-online">Fill in the template ↓</a></p>
+<div class="article-byline">
+<span class="author"><a href="/en/manel-rueda/">Manel Rueda</a></span> <span class="role">Author and creator of ikigaier</span> <time datetime="2026-12-21">21 December 2026</time>
+</div>
+</header>
+<div class="prose">
+<p>The first ikigai template I made was a napkin. About ten years ago I drew four circles on it to explain to my children something that had made me think, and that napkin held up a conversation far longer than anything that could fit on it.</p>
+<p>People looking for an ikigai template, or worksheet, usually want the same thing: a sheet that takes them from the drawing to actually doing it. Here is mine, free. You can fill it in on this page, from your phone or computer, or download the PDF and print it.</p>
+<figure>
+<img src="/assets/images/ikigai-template-preview.webp" alt="ikigaier’s blank ikigai template: the four circles, one question per circle and the box for the missing half" width="1200" height="630" loading="lazy" decoding="async">
+<figcaption>The whole template fits on one A4 sheet.</figcaption>
+</figure>
+<section class="plantilla-online" id="plantilla-online" aria-labelledby="rellenar">
+<p class="programa-etiqueta">Free · no sign-up · saved in your browser</p>
+<h2 id="rellenar">Fill in your ikigai template here</h2>
+<p>One question per circle, always about your last week. Three or four words are enough. What you write appears in the drawing below.</p>
+<div class="plantilla-campos">
+<div class="plantilla-campo">
+<label for="pl-amas">What you love</label>
+<span class="plantilla-pregunta" id="pl-amas-p">What made you lose track of time this week?</span>
+<textarea id="pl-amas" name="amas" rows="2" maxlength="70" aria-describedby="pl-amas-p"></textarea>
+</div>
+<div class="plantilla-campo">
+<label for="pl-bueno">What you’re good at</label>
+<span class="plantilla-pregunta" id="pl-bueno-p">What do people ask you for, and not someone else?</span>
+<textarea id="pl-bueno" name="bueno" rows="2" maxlength="50" aria-describedby="pl-bueno-p"></textarea>
+</div>
+<div class="plantilla-campo">
+<label for="pl-mundo">What the world needs</label>
+<span class="plantilla-pregunta" id="pl-mundo-p">Who was helped by something you did this week?</span>
+<textarea id="pl-mundo" name="mundo" rows="2" maxlength="50" aria-describedby="pl-mundo-p"></textarea>
+</div>
+<div class="plantilla-campo">
+<label for="pl-pagan">What you’re paid for</label>
+<span class="plantilla-pregunta" id="pl-pagan-p">What are you paid for today, in one sentence?</span>
+<textarea id="pl-pagan" name="pagan" rows="2" maxlength="70" aria-describedby="pl-pagan-p"></textarea>
+</div>
+</div>
+<div class="plantilla-mitad">
+<h3>The half the diagram is missing</h3>
+<p>The circles look at what you do. Now, where you do it from.</p>
+<fieldset>
+<legend>Which area do you live most on autopilot?</legend>
+<div class="plantilla-zonas">
+<label><input type="radio" name="zona" value="pasion"> passion</label>
+<label><input type="radio" name="zona" value="mision"> mission</label>
+<label><input type="radio" name="zona" value="profesion"> profession</label>
+<label><input type="radio" name="zona" value="vocacion"> vocation</label>
+</div>
+</fieldset>
+<div class="plantilla-campo">
+<label for="pl-decision">One small decision this week in which you weren’t yourself</label>
+<textarea id="pl-decision" name="decision" rows="3" maxlength="260"></textarea>
+</div>
+</div>
+<div class="plantilla-hoja" aria-live="polite"></div>
+<div class="plantilla-acciones">
+<button type="button" class="btn btn-primary" data-accion="imagen">Save as image</button>
+<button type="button" class="btn" data-accion="imprimir">Print or save as PDF</button>
+<button type="button" class="plantilla-borrar" data-accion="borrar">Start again</button>
+</div>
+<p class="plantilla-aviso" role="status"></p>
+<p class="plantilla-privacidad">What you write isn’t sent anywhere: it stays in this browser.</p>
+<div class="plantilla-mes">
+<p class="programa-etiqueta">Free programme · 4 weeks</p>
+<h3>This is a snapshot of your last week. Shall we work on it for a month?</h3>
+<p>A template puts in order what you already know about yourself. What you do with it shows over time. “A month getting to know your ikigai” starts with a test that takes about ten minutes. After that it’s two emails a week for four weeks, with one exercise each time, and in the last week you retake the test to see what has moved.</p>
+<a href="https://app.ikigaier.com/en/programa/empezar?src=plantilla" class="btn btn-primary" data-ubicacion="plantilla">Start the free month</a>
+<p class="programa-nota">Free · with your ikigaier account (with Google, one click) · unsubscribe whenever you want · <a href="/en/free-ikigai-program/">how the month works</a></p>
+</div>
+</section>
+<div class="programa-bloque">
+<p class="programa-etiqueta">To print · PDF</p>
+<h3>Prefer paper?</h3>
+<p>The same template on one blank A4 sheet, to fill in with a pencil.</p>
+<a href="/assets/descargas/ikigai-template-ikigaier.pdf" class="btn btn-primary" download>Download the template as a PDF →</a>
+<p class="programa-nota">Free · no sign-up · one-page PDF</p>
+</div>
+<h2 id="que-es">What an ikigai template is</h2>
+<p>It is the <a href="/en/blog/ikigai-diagram/">four-circle diagram</a> left blank, ready to write on: what you love, what you’re good at, what the world needs and what you can be paid for. You fill in each circle, see where your answers cross and look for the centre. The more careful versions add the names of the four areas where two circles meet (<a href="/en/blog/ikigai-diagram/#que-muestra">passion, mission, vocation and profession</a>) and a question or two to help.</p>
+<p>As a tool for clearing your head it works, which is why I use it. The trouble starts with what the usual template takes for granted.</p>
+<h2 id="que-falla">Where the usual templates fall short</h2>
+<p>First, they let you write in the abstract. “Helping people” fits in any circle and says nothing about your life. An answer like that fills the sheet and leaves the diagram as empty as before.</p>
+<p>Then, everything points to the centre. The drawing is made to pull your eye there, and when the centre comes out empty, which is what usually happens, the sheet seems to tell you that you’ve failed. The <a href="/en/blog/ikigai-diagram/#zona-ikigai">ikigai zone</a> is tiny, and what holds many people up sits in a single area, or outside the four circles.</p>
+<p>The third gap is the one I care about most. The diagram only looks at what you do, what you produce and what you get in return. In ikigaier we call that Active Ikigai. It leaves out where you do it from, how present you are, and whether you are still yourself in the small decisions. We call that Conscious Ikigai. You can have a flawless life in all four circles and be a long way from yourself.</p>
+<h2 id="que-trae">What this template includes</h2>
+<p>I made it so that those three things don’t happen, and so that it fits on one sheet. At the top there is a question for each circle, always about your last week. With one concrete answer per circle, it is harder to write in the abstract.</p>
+<p>In the middle is the diagram, large, with the four areas marked. You write three or four words in each circle and, if something shows up in two, you move it to where they cross. Below it is a box for the missing half. You mark the area you live most on autopilot and note one small decision this week in which you weren’t yourself. That box is ikigaier’s own, not part of the Japanese tradition, and it is the reason I call this version complete.</p>
+<h2 id="rellenar-en-pantalla">Online, on your phone or by hand</h2>
+<p>The easiest way is to <a href="#rellenar">fill it in above</a>: it works on your phone with nothing to download, and when you finish you can save it as an image or a PDF. What you write stays in your browser and nobody else sees it.</p>
+<p>If you prefer paper, the PDF prints on a single A4 sheet. It also has fields for typing on screen, but they only work in some PDF readers, such as Adobe Acrobat Reader; the viewers in Gmail and mobile browsers won’t let you type in them.</p>
+<h2 id="como-rellenarla">How to fill it in so that it helps</h2>
+<p>Online or in pencil, do it with your calendar or phone in front of you. Memory tends to tell you about the week you would have liked to have, and your calendar tells you about the one you had.</p>
+<p>Answer the four questions first, even if it’s with one word, and then move on to the drawing. It’s best to leave the box at the bottom for last, or for the next day, because looking at where you do things from takes more effort than making the list.</p>
+<p>If an area stays empty, leave it that way. That is information too. There is one case in which it does point to something: when your profession takes up so much room that no other area finds a place. That tends to be fixed in the calendar before it is fixed in the diagram.</p>
+<h2 id="centro-vacio">If the centre comes out empty</h2>
+<p>It happens to a lot of people. For Mieko Kamiya, the psychiatrist who began studying ikigai in the 1960s, it didn’t have to match any diagram. It could live in a single area, or outside all of them. That’s why the sheet ends with the box at the bottom.</p>
+<p>A template puts in order what you already know about yourself. It is no substitute for a good conversation with someone who knows you. If you fill it in and still can’t see things clearly, you may find it useful to read <a href="/en/blog/how-to-find-your-ikigai/">how to find your ikigai without the diagram</a> and the <a href="/en/blog/ikigai-method/">ikigai method</a>, limits included.</p>
+<h2 id="preguntas">Frequently asked questions</h2>
+<div class="faq">
+<div class="faq-item">
+<h3>Where can I download a free ikigai template?</h3>
+<p>On this page, with no sign-up. You can fill it in online right here, or download it as a PDF: one blank A4 sheet, ready to print.</p>
+</div>
+<div class="faq-item">
+<h3>Can I fill in the ikigai template on my phone or computer?</h3>
+<p>Yes, on this page: you write in each circle, see your diagram drawn and save it as an image or a PDF. There is nothing to download and no sign-up.</p>
+</div>
+<div class="faq-item">
+<h3>How do you fill in an ikigai template?</h3>
+<p>Online or in pencil, with your calendar in front of you. Answer the four questions about your last week first, then move on to the diagram, and leave the box at the bottom for last.</p>
+</div>
+<div class="faq-item">
+<h3>What is different about this template?</h3>
+<p>Besides the four circles, it has a box for looking at where you do things from: conscious ikigai. That part is <a href="/en/what-is-ikigaier/">ikigaier</a>’s own.</p>
+</div>
+<div class="faq-item">
+<h3>What do I do after filling in the template?</h3>
+<p>Look at where your answers cross and which area you live on autopilot. If you want to give it some time, <a href="/en/free-ikigai-program/">“A month getting to know your ikigai”</a> is a free four-week programme, with two emails a week and one exercise each time.</p>
+</div>
+</div>
+<div class="programa-bloque">
+          <p class="programa-etiqueta">Ikigai test · free</p>
+          <h3>Is what’s missing in what you do, or in how you live it?</h3>
+          <p>The ikigaier test tells you in 16 questions: what holds you up, what needs your attention and an exercise for your week. When you finish, if you like, you can carry on with a month of exercises: two emails a week for four weeks, plus welcome and closing emails, free.</p>
+          <a href="/en/ikigai-test/" class="btn btn-primary">Take the ikigai test →</a>
+          <p class="programa-nota">Free · no sign-up · about ten minutes</p>
+</div>
+<h2 id="fuentes">Sources</h2>
+<div class="fuentes">
+<ol>
+<li>Zuzunaga, Andrés. Purpose diagram (2011), published in <em>¿Qué harías si el dinero no fuera un problema?</em></li>
+<li>Winn, Marc. “What is your ikigai?” (2014). The article that linked the diagram to the word <em>ikigai</em>. <a href="https://theviewinside.me/ikigai" target="_blank" rel="noopener noreferrer">theviewinside.me</a>.</li>
+<li>Kamiya, Mieko. <em>Ikigai ni tsuite</em> (1966). The founding text in the study of ikigai.</li>
+</ol>
+<p class="nota-editorial">The origin of the diagram relies on the sources cited. The template’s questions, the reading of the areas and the distinction between Active Ikigai and Conscious Ikigai are ikigaier’s own. Last updated: 21 December 2026.</p>
+</div>
+</div>
+</article>
+</main>
+<footer class="site-footer">
+<picture>
+<source srcset="/assets/images/bigote-separador-300.webp?v=2" type="image/webp">
+<img class="footer-ikionda" src="/assets/images/bigote-separador-300.png?v=2" alt="ikigaier moustache" width="180" height="135" aria-hidden="true" decoding="async">
+</picture>
+<p>ikigaier · Manel Rueda · 2026</p>
+<p class="footer-legal"><a href="/en/privacy/">Privacy policy</a> · <a href="/en/cookies/">Cookie policy</a> · <button type="button" class="iki-cookies-config" data-cookies-config>Cookie settings</button></p>
+<a class="footer-link-back" href="https://manelrueda.com" target="_blank" rel="me noopener">← back to manelrueda.com</a>
+</footer>
+<script src="/assets/js/main.js?v=2" defer></script>
+<script src="/assets/js/plantilla.js?v=3" defer></script>
+<script src="/assets/js/guia.js?v=9" defer></script>
+  <script src="/assets/js/cookies.js?v=2" defer></script>
+</body>
+</html>

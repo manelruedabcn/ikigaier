@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+
+<html lang="ca">
+<head>
+<!-- Analítica con consentimiento: Google Analytics y GTM solo se cargan si la
+     persona acepta en el aviso de cookies (/assets/js/cookies.js) -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+window.ikiCargarAnalitica=function(){
+  if(window.ikiAnaliticaCargada)return;window.ikiAnaliticaCargada=true;
+  gtag('consent','update',{analytics_storage:'granted'});
+  gtag('js',new Date());gtag('config','G-T2ZZKZFLHH');
+  dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+  ['https://www.googletagmanager.com/gtag/js?id=G-T2ZZKZFLHH','https://www.googletagmanager.com/gtm.js?id=GTM-K7BXTLDM'].forEach(function(u){
+    var s=document.createElement('script');s.async=true;s.src=u;document.head.appendChild(s);});
+};
+try{var c=JSON.parse(localStorage.getItem('iki-cookies')||'null');
+  if(c&&c.e==='si'&&Date.now()-c.t<31536000000)ikiCargarAnalitica();}catch(e){}
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FDFBF7">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="description" content="Plantilla ikigai en blanc per omplir en línia, aquí mateix, o en PDF per imprimir. Els quatre cercles, una pregunta per cercle i la meitat que se sol oblidar. Gratis.">
+<title>Plantilla ikigai en blanc per omplir en línia (gratis) · ikigaier</title>
+  <link rel="canonical" href="https://www.ikigaier.com/ca/blog/plantilla-ikigai/">
+  <link rel="alternate" hreflang="es" href="https://www.ikigaier.com/es/blog/plantilla-ikigai/">
+  <link rel="alternate" hreflang="ca" href="https://www.ikigaier.com/ca/blog/plantilla-ikigai/">
+  <link rel="alternate" hreflang="en" href="https://www.ikigaier.com/en/blog/ikigai-template/">
+  <link rel="alternate" hreflang="x-default" href="https://www.ikigaier.com/es/blog/plantilla-ikigai/">
+<link rel="icon" type="image/png" sizes="any" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+<link rel="manifest" href="/assets/site.webmanifest">
+<meta property="og:site_name" content="ikigaier">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:title" content="Plantilla ikigai en blanc per omplir en línia o imprimir">
+<meta property="og:description" content="Un full amb els quatre cercles, una pregunta per cercle i la meitat que els falta: des d’on fas el que fas. S’omple en línia, aquí mateix, o en PDF per imprimir.">
+<meta property="og:url" content="https://www.ikigaier.com/ca/blog/plantilla-ikigai/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ca_ES">
+<meta property="og:image" content="https://www.ikigaier.com/assets/images/og-plantilla-ikigai-ca.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Plantilla ikigai d’ikigaier en un full, amb el diagrama dels quatre cercles">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Plantilla ikigai en blanc per omplir en línia o imprimir">
+<meta name="twitter:description" content="Un full amb els quatre cercles, una pregunta per cercle i la meitat que els falta: des d’on fas el que fas. S’omple en línia, aquí mateix, o en PDF per imprimir.">
+<meta name="twitter:image" content="https://www.ikigaier.com/assets/images/og-plantilla-ikigai-ca.png">
+<meta name="twitter:image:alt" content="Plantilla ikigai d’ikigaier en un full, amb el diagrama dels quatre cercles">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css?v=16">
+<link rel="stylesheet" href="/assets/css/talleres.css?v=2">
+<link rel="stylesheet" href="/assets/css/article.css?v=6">
+<link rel="stylesheet" href="/assets/css/plantilla.css?v=2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.ikigaier.com/#website",
+      "url": "https://www.ikigaier.com/",
+      "name": "ikigaier",
+      "inLanguage": "ca",
+      "publisher": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "description": "Projecte editorial de Manel Rueda sobre l’ikigai conscient: llibres, test d’ikigai gratuït, tallers i blog.",
+      "potentialAction": {
+        "@type": "ReadAction",
+        "target": "https://www.ikigaier.com/ca/blog/"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.ikigaier.com/#organization",
+      "name": "ikigaier",
+      "url": "https://www.ikigaier.com/",
+      "logo": "https://www.ikigaier.com/assets/images/logo-ikigaier-bicolor.png?v=11",
+      "founder": {
+        "@id": "https://www.ikigaier.com/#person"
+      },
+      "description": "ikigaier és l’enfocament sobre l’ikigai creat per Manel Rueda. Uneix l’ikigai actiu (el que fas i aportes) amb l’ikigai conscient (com ho vius). Llibres, test d’ikigai gratuït, tallers i newsletter.",
+      "sameAs": [
+        "https://manelrueda.com",
+        "https://ikigaier.substack.com",
+        "https://substack.com/@manelrueda",
+        "https://www.instagram.com/manel_rueda/",
+        "https://www.tiktok.com/@manelbcn68",
+        "https://www.amazon.es/stores/Manel-Rueda/author/B0GX5X8QX7"
+      ],
+      "email": "hola@ikigaier.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "informació",
+        "email": "hola@ikigaier.com",
+        "availableLanguage": [
+          "es",
+          "ca",
+          "en"
+        ]
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ES"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.ikigaier.com/#person",
+      "name": "Manel Rueda",
+      "url": "https://www.ikigaier.com/ca/manel-rueda/",
+      "image": "https://www.ikigaier.com/assets/images/manel-rueda.jpg?v=3",
+      "jobTitle": "Autor",
+      "sameAs": [
+        "https://manelrueda.com",
+        "https://ikigaier.substack.com",
+        "https://substack.com/@manelrueda",
+        "https://www.instagram.com/manel_rueda/",
+        "https://www.amazon.es/stores/Manel-Rueda/author/B0GX5X8QX7"
+      ],
+      "description": "Autor i creador d’ikigaier. Escriu sobre l’ikigai conscient i la unió del fer i l’ésser.",
+      "worksFor": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ES"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "informació",
+        "email": "hola@ikigaier.com"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.ikigaier.com/ca/blog/plantilla-ikigai/#article",
+      "isPartOf": {
+        "@id": "https://www.ikigaier.com/#website"
+      },
+      "mainEntityOfPage": "https://www.ikigaier.com/ca/blog/plantilla-ikigai/",
+      "headline": "Plantilla ikigai en blanc per omplir en línia o imprimir",
+      "description": "Un full amb els quatre cercles, una pregunta per cercle i la meitat que els falta: des d’on fas el que fas. S’omple en línia, aquí mateix, o en PDF per imprimir.",
+      "inLanguage": "ca",
+      "image": "https://www.ikigaier.com/assets/images/og-plantilla-ikigai-ca.png",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "articleSection": "Plantilla ikigai",
+      "author": {
+        "@id": "https://www.ikigaier.com/#person"
+      },
+      "publisher": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Ikigai"
+        },
+        {
+          "@type": "Thing",
+          "name": "Plantilla ikigai"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.ikigaier.com/ca/blog/plantilla-ikigai/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inici",
+          "item": "https://www.ikigaier.com/ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.ikigaier.com/ca/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Plantilla ikigai",
+          "item": "https://www.ikigaier.com/ca/blog/plantilla-ikigai/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.ikigaier.com/ca/blog/plantilla-ikigai/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "On puc descarregar una plantilla ikigai gratis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En aquesta mateixa pàgina, sense registre. Pots omplir-la en línia aquí mateix o descarregar-la en PDF, en un full A4 en blanc, per imprimir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Es pot omplir la plantilla ikigai al mòbil o a l’ordinador?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, en aquesta mateixa pàgina: escrius a cada cercle, veus el teu diagrama dibuixat i el deses com a imatge o com a PDF. No cal descarregar res ni registrar-se."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Com s’omple la plantilla ikigai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En línia o a llapis, i amb l’agenda al davant. Respon primer les quatre preguntes sobre la teva última setmana, passa després al diagrama i deixa el requadre de sota per al final."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Què té de diferent aquesta plantilla?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A més dels quatre cercles, porta un requadre per mirar des d’on fas les coses, l’ikigai conscient. És la part pròpia d’ikigaier."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Què faig després d’omplir la plantilla?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mirar on es creuen les teves respostes i quina zona vius en pilot automàtic. Si vols treballar-ho amb temps, «Un mes coneixent el teu ikigai» és un programa gratuït de quatre setmanes, amb dos correus per setmana i un exercici cada vegada."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Salta al contingut</a>
+<header class="site-header">
+<div class="site-header-inner">
+<a href="/ca/" class="site-header-logo" aria-label="ikigaier · Inici">
+<img src="/assets/images/logo-ikigaier-bicolor-600.webp" srcset="/assets/images/logo-ikigaier-bicolor-400.webp 400w, /assets/images/logo-ikigaier-bicolor-600.webp 600w" sizes="(max-width: 760px) 193px, 293px" alt="ikigaier" width="293" height="92" fetchpriority="high">
+</a>
+<button class="nav-toggle" id="nav-toggle" aria-label="Obrir el menú" aria-expanded="false" aria-controls="nav-links">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<nav class="site-header-nav" id="nav-links" aria-label="Navegació principal">
+        <a href="/ca/">Inici</a>
+        <a href="/ca/llibres/">Llibres</a>
+        <a href="/ca/tallers/">Tallers</a>
+        <a href="/ca/ikigai/">Ikigai</a>
+        <a href="/ca/que-es-ikigaier/">Què és ikigaier</a>
+        <a href="/ca/blog/" aria-current="page">Blog</a>
+        <a href="/ca/manel-rueda/">Sobre mi</a>
+        <a href="https://app.ikigaier.com/ca/login">Entrar</a>
+        <a href="/ca/test-d-ikigai/" class="nav-destacado">Test ikigai gratuït</a>
+        <a href="/es/blog/plantilla-ikigai/" hreflang="es" lang="es" class="nav-idioma" title="Castellano" aria-label="Castellano"><span class="nav-idioma-corto" aria-hidden="true">ES</span><span class="nav-idioma-largo">Castellano</span></a>
+        <a href="/en/blog/ikigai-template/" hreflang="en" lang="en" class="nav-idioma" title="English" aria-label="English"><span class="nav-idioma-corto" aria-hidden="true">EN</span><span class="nav-idioma-largo">English</span></a>
+      </nav>
+</div>
+<div class="nav-overlay" id="nav-overlay"></div>
+</header>
+<nav class="breadcrumb" aria-label="Fil d’Ariadna">
+<a href="/ca/">Inici</a><span aria-hidden="true">›</span><a href="/ca/blog/">Blog</a><span aria-hidden="true">›</span><span>Plantilla ikigai</span>
+</nav>
+<main id="contenido">
+<article class="article-wrap">
+<header class="article-head">
+<h1>Plantilla ikigai en blanc: la versió completa, per omplir en línia o imprimir</h1>
+<p class="article-standfirst">Un full amb els quatre cercles, una pregunta per a cadascun i el que el diagrama no mira: des d’on fas el que fas. S’omple aquí mateix o s’imprimeix.</p>
+<p class="plantilla-atajo"><a class="btn btn-primary" href="#plantilla-online">Omplir la plantilla ↓</a></p>
+<div class="article-byline">
+<span class="author"><a href="/ca/manel-rueda/">Manel Rueda</a></span> <span class="role">Autor i creador d’ikigaier</span> <time datetime="2026-12-21">21 de desembre de 2026</time>
+</div>
+</header>
+<div class="prose">
+<p>La primera plantilla ikigai que vaig fer va ser un tovalló. Fa uns deu anys vaig dibuixar quatre cercles als meus fills per explicar-los una cosa que m’havia fet pensar, i aquell tovalló va aguantar una conversa força més llarga del que hi cabia.</p>
+<p>Qui busca una plantilla ikigai sol voler això mateix, un full on passar del dibuix a la pràctica. Aquí tens la meva, gratis. La pots omplir en aquesta mateixa pàgina, des del mòbil o l’ordinador, o descarregar-la en PDF per imprimir.</p>
+<figure>
+<img src="/assets/images/plantilla-ikigai-vista-ca.webp" alt="Plantilla ikigai en blanc d’ikigaier per omplir: els quatre cercles, una pregunta per cercle i el requadre de la meitat que falta" width="1200" height="630" loading="lazy" decoding="async">
+<figcaption>La plantilla sencera cap en un full A4.</figcaption>
+</figure>
+<section class="plantilla-online" id="plantilla-online" aria-labelledby="rellenar">
+<p class="programa-etiqueta">Gratis · sense registre · es desa al teu navegador</p>
+<h2 id="rellenar">Omple la teva plantilla ikigai aquí</h2>
+<p>Una pregunta per cercle, sempre sobre la teva última setmana. N’hi ha prou amb tres o quatre paraules. El que escriguis apareix al dibuix de sota.</p>
+<div class="plantilla-campos">
+<div class="plantilla-campo">
+<label for="pl-amas">El que estimes</label>
+<span class="plantilla-pregunta" id="pl-amas-p">En què et va volar el temps aquesta setmana?</span>
+<textarea id="pl-amas" name="amas" rows="2" maxlength="70" aria-describedby="pl-amas-p"></textarea>
+</div>
+<div class="plantilla-campo">
+<label for="pl-bueno">Allò en què ets bo</label>
+<span class="plantilla-pregunta" id="pl-bueno-p">Què et demanen a tu i no a una altra persona?</span>
+<textarea id="pl-bueno" name="bueno" rows="2" maxlength="50" aria-describedby="pl-bueno-p"></textarea>
+</div>
+<div class="plantilla-campo">
+<label for="pl-mundo">El que el món necessita</label>
+<span class="plantilla-pregunta" id="pl-mundo-p">A qui li va servir alguna cosa que vas fer aquesta setmana?</span>
+<textarea id="pl-mundo" name="mundo" rows="2" maxlength="50" aria-describedby="pl-mundo-p"></textarea>
+</div>
+<div class="plantilla-campo">
+<label for="pl-pagan">Allò per què et paguen</label>
+<span class="plantilla-pregunta" id="pl-pagan-p">Per què et paguen avui, dit en una frase?</span>
+<textarea id="pl-pagan" name="pagan" rows="2" maxlength="70" aria-describedby="pl-pagan-p"></textarea>
+</div>
+</div>
+<div class="plantilla-mitad">
+<h3>La meitat que falta al diagrama</h3>
+<p>Els cercles miren el que fas. Ara, des d’on ho fas.</p>
+<fieldset>
+<legend>Quina zona vius més en pilot automàtic?</legend>
+<div class="plantilla-zonas">
+<label><input type="radio" name="zona" value="pasion"> passió</label>
+<label><input type="radio" name="zona" value="mision"> missió</label>
+<label><input type="radio" name="zona" value="profesion"> professió</label>
+<label><input type="radio" name="zona" value="vocacion"> vocació</label>
+</div>
+</fieldset>
+<div class="plantilla-campo">
+<label for="pl-decision">Una decisió petita d’aquesta setmana en què no vas ser tu</label>
+<textarea id="pl-decision" name="decision" rows="3" maxlength="260"></textarea>
+</div>
+</div>
+<div class="plantilla-hoja" aria-live="polite"></div>
+<div class="plantilla-acciones">
+<button type="button" class="btn btn-primary" data-accion="imagen">Desar com a imatge</button>
+<button type="button" class="btn" data-accion="imprimir">Imprimir o desar en PDF</button>
+<button type="button" class="plantilla-borrar" data-accion="borrar">Començar en blanc</button>
+</div>
+<p class="plantilla-aviso" role="status"></p>
+<p class="plantilla-privacidad">El que escrius no s’envia enlloc: es queda en aquest navegador.</p>
+<div class="plantilla-mes">
+<p class="programa-etiqueta">Programa gratuït · 4 setmanes</p>
+<h3>Això és una foto de la teva última setmana. La treballem durant un mes?</h3>
+<p>Una plantilla ordena el que ja saps de tu. El que en fas es veu amb temps. «Un mes coneixent el teu ikigai» comença amb un test d’uns deu minuts. Després són dos correus per setmana durant quatre setmanes, amb un exercici cada vegada, i a l’última repeteixes el test per veure què s’ha mogut.</p>
+<a href="https://app.ikigaier.com/ca/programa/empezar?src=plantilla" class="btn btn-primary" data-ubicacion="plantilla">Començar el mes gratis</a>
+<p class="programa-nota">Gratuït · amb el teu compte ikigaier (amb Google, un clic) · et dones de baixa quan vulguis · <a href="/ca/programa-ikigai-gratuit/">com és el mes</a></p>
+</div>
+</section>
+<div class="programa-bloque">
+<p class="programa-etiqueta">Per imprimir · PDF</p>
+<h3>Prefereixes paper?</h3>
+<p>La mateixa plantilla en un full A4, en blanc, per omplir a llapis.</p>
+<a href="/assets/descargas/plantilla-ikigai-ikigaier-ca.pdf" class="btn btn-primary" download>Descarregar la plantilla en PDF →</a>
+<p class="programa-nota">Gratis · sense registre · PDF d’una pàgina</p>
+</div>
+<h2 id="que-es">Què és una plantilla ikigai</h2>
+<p>És el <a href="/ca/blog/diagrama-ikigai/">diagrama dels quatre cercles</a> en blanc, a punt per escriure-hi: el que estimes, allò en què ets bo, el que el món necessita i allò per què et poden pagar. Omples cada cercle, mires on es creuen les respostes i busques el centre. Les versions més cuidades hi afegeixen el nom de les quatre zones on es toquen dos cercles (<a href="/ca/blog/diagrama-ikigai/#que-muestra">passió, missió, vocació i professió</a>) i alguna pregunta d’ajuda.</p>
+<p>Com a eina per ordenar el cap funciona, i per això la faig servir. Els problemes surten amb el que la plantilla habitual dona per fet.</p>
+<h2 id="que-falla">El que sol fallar a les plantilles habituals</h2>
+<p>El primer és que et deixa escriure en abstracte. «Ajudar la gent» cap a qualsevol cercle i no diu res de la teva vida. Una resposta així omple el full i deixa el diagrama igual de buit que abans.</p>
+<p>Després, tot apunta al centre. El dibuix està fet perquè la vista hi vagi, i quan el centre surt buit, que és el més freqüent, el full sembla dir-te que has suspès. La <a href="/ca/blog/diagrama-ikigai/#zona-ikigai">zona ikigai</a> és petitíssima, i el que sosté molta gent és en una sola zona o fora dels quatre cercles.</p>
+<p>La tercera mancança és la que m’importa més. El diagrama només mira el que fas, què produeixes i a canvi de què. A ikigaier en diem Ikigai Actiu. Deixa fora des d’on ho fas, amb quina presència i si en les decisions petites continues sent tu, que és el que anomenem Ikigai Conscient. Es pot tenir una vida impecable en els quatre cercles i estar força lluny d’un mateix.</p>
+<h2 id="que-trae">Què porta aquesta plantilla</h2>
+<p>L’he feta perquè aquestes tres coses no passin, i perquè càpiga en un full. A dalt té una pregunta per cercle, sempre sobre la teva última setmana. Amb una resposta concreta per cercle és més difícil escriure en abstracte.</p>
+<p>Al centre hi ha el diagrama, gran, amb les quatre zones marcades. Escrius tres o quatre paraules a cada cercle i, si alguna cosa surt en dos, la portes a l’encreuament. A sota hi ha un requadre per a la meitat que falta. Marques la zona que vius més en pilot automàtic i apuntes una decisió petita de la setmana en què no vas ser tu. Aquest requadre és elaboració pròpia d’ikigaier, no forma part de la tradició japonesa, i és el que fa que en digui completa.</p>
+<h2 id="rellenar-en-pantalla">En línia, al mòbil o a mà</h2>
+<p>La manera més còmoda és <a href="#rellenar">omplir-la aquí dalt</a>: funciona al mòbil sense descarregar res, i en acabar la deses com a imatge o com a PDF. El que escrius es queda al teu navegador i no ho veu ningú més.</p>
+<p>Si prefereixes el paper, el PDF s’imprimeix en un sol full A4. També té caselles per escriure en pantalla, però només funcionen amb alguns lectors de PDF, com Adobe Acrobat Reader; el visor de Gmail o del navegador del mòbil no hi deixa escriure.</p>
+<h2 id="como-rellenarla">Com omplir-la perquè serveixi</h2>
+<p>En línia o a llapis, fes-la amb l’agenda o el telèfon al davant. La memòria tendeix a explicar-te la setmana que t’hauria agradat tenir, i el calendari t’explica la que vas tenir.</p>
+<p>Contesta primer les quatre preguntes, encara que sigui amb una paraula, i després passa al dibuix. El requadre de sota convé deixar-lo per al final, o per a l’endemà, perquè mirar des d’on fas les coses costa més que fer la llista.</p>
+<p>Si una zona es queda buida, deixa-la així. També és informació. Hi ha un cas en què sí que avisa d’alguna cosa: quan la professió ocupa tant que cap altra zona hi troba lloc. Això se sol arreglar abans a l’agenda que al diagrama.</p>
+<h2 id="centro-vacio">Si el centre et surt buit</h2>
+<p>Li passa a molta gent. Per a Mieko Kamiya, la psiquiatra que va començar a estudiar l’ikigai als anys seixanta, no calia que coincidís amb cap diagrama. Podia viure en una sola zona o fora de totes. Per això el full acaba amb el requadre de sota.</p>
+<p>Una plantilla ordena el que ja saps de tu. No substitueix una bona conversa amb algú que et conegui. Si després d’omplir-la continues sense veure-ho clar, et poden servir <a href="/ca/blog/com-trobar-el-teu-ikigai/">com trobar el teu ikigai sense el diagrama</a> i el <a href="/ca/blog/metode-ikigai/">mètode ikigai</a> explicat amb els seus límits.</p>
+<h2 id="preguntas">Preguntes freqüents</h2>
+<div class="faq">
+<div class="faq-item">
+<h3>On puc descarregar una plantilla ikigai gratis?</h3>
+<p>En aquesta mateixa pàgina, sense registre. Pots omplir-la en línia aquí mateix o descarregar-la en PDF, en un full A4 en blanc, per imprimir.</p>
+</div>
+<div class="faq-item">
+<h3>Es pot omplir la plantilla ikigai al mòbil o a l’ordinador?</h3>
+<p>Sí, en aquesta mateixa pàgina: escrius a cada cercle, veus el teu diagrama dibuixat i el deses com a imatge o com a PDF. No cal descarregar res ni registrar-se.</p>
+</div>
+<div class="faq-item">
+<h3>Com s’omple la plantilla ikigai?</h3>
+<p>En línia o a llapis, i amb l’agenda al davant. Respon primer les quatre preguntes sobre la teva última setmana, passa després al diagrama i deixa el requadre de sota per al final.</p>
+</div>
+<div class="faq-item">
+<h3>Què té de diferent aquesta plantilla?</h3>
+<p>A més dels quatre cercles, porta un requadre per mirar des d’on fas les coses, l’ikigai conscient. És la part pròpia d’<a href="/ca/que-es-ikigaier/">ikigaier</a>.</p>
+</div>
+<div class="faq-item">
+<h3>Què faig després d’omplir la plantilla?</h3>
+<p>Mirar on es creuen les teves respostes i quina zona vius en pilot automàtic. Si vols treballar-ho amb temps, <a href="/ca/programa-ikigai-gratuit/">«Un mes coneixent el teu ikigai»</a> és un programa gratuït de quatre setmanes, amb dos correus per setmana i un exercici cada vegada.</p>
+</div>
+</div>
+<div class="programa-bloque">
+          <p class="programa-etiqueta">Test d’ikigai · gratuït</p>
+          <h3>El que et falta és en el que fas o en com ho vius?</h3>
+          <p>El test ikigaier t’ho diu en 16 preguntes: què et sosté, què demana la teva atenció i un exercici per a la setmana. En acabar, si vols, pots continuar amb un mes d’exercicis: dos correus per setmana durant quatre setmanes, més benvinguda i tancament, gratuït.</p>
+          <a href="/ca/test-d-ikigai/" class="btn btn-primary">Fer el test d’ikigai →</a>
+          <p class="programa-nota">Gratuït · sense registre · uns deu minuts</p>
+</div>
+<h2 id="fuentes">Fonts</h2>
+<div class="fuentes">
+<ol>
+<li>Zuzunaga, Andrés. Diagrama del propòsit (2011), publicat a <em>¿Qué harías si el dinero no fuera un problema?</em></li>
+<li>Winn, Marc. «What is your ikigai?» (2014). Article que va associar el diagrama amb la paraula <em>ikigai</em>. <a href="https://theviewinside.me/ikigai" target="_blank" rel="noopener noreferrer">theviewinside.me</a>.</li>
+<li>Kamiya, Mieko. <em>Ikigai ni tsuite</em> (1966). Text fundacional de l’estudi de l’ikigai.</li>
+</ol>
+<p class="nota-editorial">L’origen del diagrama es basa en les fonts citades. Les preguntes de la plantilla, la lectura de les zones i la distinció entre Ikigai Actiu i Ikigai Conscient són elaboració pròpia d’ikigaier. Última actualització: 21 de desembre de 2026.</p>
+</div>
+</div>
+</article>
+</main>
+<footer class="site-footer">
+<picture>
+<source srcset="/assets/images/bigote-separador-300.webp?v=2" type="image/webp">
+<img class="footer-ikionda" src="/assets/images/bigote-separador-300.png?v=2" alt="Bigoti d’ikigaier" width="180" height="135" aria-hidden="true" decoding="async">
+</picture>
+<p>ikigaier · Manel Rueda · 2026</p>
+<p class="footer-legal"><a href="/ca/privacitat/">Política de privacitat</a> · <a href="/ca/galetes/">Política de galetes</a> · <button type="button" class="iki-cookies-config" data-cookies-config>Configurar galetes</button></p>
+<a class="footer-link-back" href="https://manelrueda.com" target="_blank" rel="me noopener">← tornar a manelrueda.com</a>
+</footer>
+<script src="/assets/js/main.js?v=2" defer></script>
+<script src="/assets/js/plantilla.js?v=3" defer></script>
+<script src="/assets/js/guia.js?v=9" defer></script>
+  <script src="/assets/js/cookies.js?v=2" defer></script>
+</body>
+</html>
