@@ -1,0 +1,39 @@
+/* Plantilla ikigai para rellenar online (/es/blog/plantilla-ikigai/) */
+.plantilla-online { margin: 2.6rem 0; padding: 1.8rem 1.6rem 2rem; background: #FCFAF7; border: 1px solid rgba(194,134,107,0.45); border-radius: 6px; }
+.plantilla-online .programa-etiqueta { font-family: 'Inter', sans-serif; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--acento-texto); margin: 0 0 0.5rem; }
+.plantilla-online h2 { margin-top: 0; }
+.plantilla-campos { display: grid; gap: 1.1rem; margin: 1.4rem 0; }
+@media (min-width: 720px) { .plantilla-campos { grid-template-columns: 1fr 1fr; } }
+.plantilla-campo label { display: block; font-family: 'Inter', sans-serif; font-weight: 600; font-size: var(--fs-apoyo); color: var(--negro); }
+.plantilla-campo .plantilla-pregunta { display: block; font-family: 'Inter', sans-serif; font-size: var(--fs-etiqueta); color: var(--texto-secundario); margin: 0.15rem 0 0.4rem; }
+.plantilla-campo textarea { width: 100%; box-sizing: border-box; min-height: 3.2em; padding: 0.6rem 0.7rem; font: inherit; font-family: 'Inter', sans-serif; font-size: 16px; line-height: 1.4; color: var(--negro); background: #fff; border: 1px solid #C9BFB4; border-radius: 4px; resize: vertical; }
+.plantilla-campo textarea:focus { outline: 2px solid var(--coral); outline-offset: 1px; border-color: var(--coral); }
+.plantilla-mitad { margin: 1.6rem 0 1.2rem; padding: 1.2rem 1.2rem 1.3rem; background: #F2EDE6; border-radius: 6px; }
+.plantilla-mitad h3 { margin: 0 0 0.4rem; font-size: 1.25rem; }
+.plantilla-mitad p { font-size: var(--fs-apoyo); margin: 0 0 0.8rem; }
+.plantilla-mitad fieldset { border: 0; padding: 0; margin: 0 0 0.9rem; }
+.plantilla-mitad legend { font-family: 'Inter', sans-serif; font-weight: 600; font-size: var(--fs-etiqueta); color: var(--negro); margin-bottom: 0.4rem; }
+.plantilla-zonas { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.plantilla-zonas label { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 44px; padding: 0 0.9rem; font-family: 'Inter', sans-serif; font-size: var(--fs-etiqueta); background: #fff; border: 1px solid #C9BFB4; border-radius: 22px; cursor: pointer; }
+.plantilla-zonas input { accent-color: #94583E; }
+.plantilla-hoja { margin: 1.4rem auto 0; max-width: 520px; background: #FCFAF7; box-shadow: 0 1px 6px rgba(39,39,39,0.12); }
+.plantilla-hoja svg { display: block; width: 100%; height: auto; }
+.plantilla-acciones { display: flex; flex-wrap: wrap; gap: 0.7rem; justify-content: center; margin: 1.3rem 0 0.4rem; }
+.plantilla-acciones .btn { font-size: 0.95rem; }
+.plantilla-borrar { background: none; border: 0; padding: 0.6rem; min-height: 44px; font-family: 'Inter', sans-serif; font-size: var(--fs-etiqueta); color: var(--texto-secundario); text-decoration: underline; cursor: pointer; }
+#plantilla-online .plantilla-aviso { min-height: 1.4em; text-align: center; font-family: 'Inter', sans-serif; font-size: var(--fs-etiqueta); color: var(--acento-texto); margin: 0; }
+#plantilla-online .plantilla-privacidad { text-align: center; font-family: 'Inter', sans-serif; font-size: 0.8125rem; color: var(--texto-secundario); margin: 0.3rem 0 0; }
+.plantilla-online:not(.plantilla-lista) .plantilla-acciones { display: none; }
+.plantilla-mes { margin: 1.8rem 0 0; padding: 1.4rem 1.3rem 1.5rem; background: rgba(194,134,107,0.09); border-left: 3px solid var(--coral); border-radius: 4px; }
+.plantilla-mes h3 { margin: 0 0 0.5rem; font-size: 1.35rem; }
+.plantilla-mes p { font-size: var(--fs-apoyo); margin: 0 0 1rem; }
+.plantilla-mes .programa-nota { font-family: 'Inter', sans-serif; font-size: 0.8125rem; opacity: 0.8; margin: 0.8rem 0 0; }
+.plantilla-completa .plantilla-mes { border-left-width: 5px; background: rgba(194,134,107,0.14); }
+
+@media print {
+  html.imprimir-plantilla body * { visibility: hidden !important; }
+  html.imprimir-plantilla .plantilla-hoja,
+  html.imprimir-plantilla .plantilla-hoja * { visibility: visible !important; }
+  html.imprimir-plantilla .plantilla-hoja { position: absolute; top: 0; left: 0; width: 100%; max-width: none; margin: 0; box-shadow: none; }
+  @page { size: A4; margin: 10mm; }
+}
