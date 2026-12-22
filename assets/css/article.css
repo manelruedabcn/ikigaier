@@ -268,3 +268,6 @@ figcaption {
 .sigue-leyendo .sigue-carta { margin: 0.9rem 0 0; font-size: 0.95rem; }
 .prose .sigue-leyendo a, .sigue-leyendo a { color: inherit; text-decoration: underline; text-decoration-color: rgba(194,134,107,0.6); text-underline-offset: 3px; }
 .prose .sigue-leyendo a:hover, .sigue-leyendo a:hover { text-decoration-color: var(--coral); }
+/* Invitación breve a media lectura: un párrafo que se distingue del texto sin cortarlo. */
+.prose .invitacion { margin: 2.2rem 0; padding: 0.2rem 0 0.2rem 1.2rem; border-left: 2px solid var(--coral); }
+.prose .invitacion a { display: inline-block; margin-top: 0.35rem; font-weight: 500; }
