@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Analítica con consentimiento: Google Analytics y GTM solo se cargan si la
+     persona acepta en el aviso de cookies (/assets/js/cookies.js) -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+window.ikiCargarAnalitica=function(){
+  if(window.ikiAnaliticaCargada)return;window.ikiAnaliticaCargada=true;
+  gtag('consent','update',{analytics_storage:'granted'});
+  gtag('js',new Date());gtag('config','G-T2ZZKZFLHH');
+  dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+  ['https://www.googletagmanager.com/gtag/js?id=G-T2ZZKZFLHH','https://www.googletagmanager.com/gtm.js?id=GTM-K7BXTLDM'].forEach(function(u){
+    var s=document.createElement('script');s.async=true;s.src=u;document.head.appendChild(s);});
+};
+try{var c=JSON.parse(localStorage.getItem('iki-cookies')||'null');
+  if(c&&c.e==='si'&&Date.now()-c.t<31536000000)ikiCargarAnalitica();}catch(e){}
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FDFBF7">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="description" content="Cuatro mitos sobre los propósitos de año nuevo, qué dicen los estudios de verdad y cómo hacer la lista al revés: mirar qué venía ya en marcha antes de enero.">
+  <title>Propósitos de año nuevo: 4 mitos y una lista al revés</title>
+  <link rel="canonical" href="https://www.ikigaier.com/es/blog/propositos-de-ano-nuevo/">
+  <link rel="alternate" hreflang="es" href="https://www.ikigaier.com/es/blog/propositos-de-ano-nuevo/">
+  <link rel="alternate" hreflang="x-default" href="https://www.ikigaier.com/es/blog/propositos-de-ano-nuevo/">
+
+  <link rel="icon" type="image/png" sizes="any" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/ikigaier-isotipo-favicon.png?v=12">
+  <link rel="manifest" href="/assets/site.webmanifest">
+
+  <meta property="og:site_name" content="ikigaier">
+
+
+
+  <meta property="og:title" content="Propósitos de año nuevo: lo que no te contaron">
+  <meta property="og:description" content="Cuatro mitos sobre los propósitos de año nuevo, qué dicen los estudios de verdad y cómo hacer la lista al revés: mirar qué venía ya en marcha antes de enero.">
+  <meta property="og:url" content="https://www.ikigaier.com/es/blog/propositos-de-ano-nuevo/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://www.ikigaier.com/assets/images/og-image.png?v=2">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ikigaier · El ikigai que no te contaron · por Manel Rueda">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Propósitos de año nuevo: lo que no te contaron">
+  <meta name="twitter:description" content="Cuatro mitos sobre los propósitos de año nuevo, qué dicen los estudios de verdad y cómo hacer la lista al revés: mirar qué venía ya en marcha antes de enero.">
+  <meta name="twitter:image" content="https://www.ikigaier.com/assets/images/og-image.png?v=2">
+  <meta name="twitter:image:alt" content="ikigaier · El ikigai que no te contaron · por Manel Rueda">
+
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  <link rel="stylesheet" href="/assets/css/main.css?v=16">
+  <link rel="stylesheet" href="/assets/css/talleres.css?v=2">
+  <link rel="stylesheet" href="/assets/css/article.css?v=7">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.ikigaier.com/#website",
+      "url": "https://www.ikigaier.com/",
+      "name": "ikigaier",
+      "inLanguage": "es",
+      "publisher": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "description": "Proyecto editorial de Manel Rueda sobre el ikigai consciente: libros, test de ikigai gratuito, talleres y blog.",
+      "potentialAction": {
+        "@type": "ReadAction",
+        "target": "https://www.ikigaier.com/es/blog/"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.ikigaier.com/#organization",
+      "name": "ikigaier",
+      "url": "https://www.ikigaier.com/",
+      "logo": "https://www.ikigaier.com/assets/images/logo-ikigaier-bicolor.png?v=11",
+      "founder": {
+        "@id": "https://www.ikigaier.com/#person"
+      },
+      "description": "ikigaier es el enfoque sobre el ikigai creado por Manel Rueda. Une el ikigai activo (lo que haces y aportas) con el ikigai consciente (cómo lo vives). Libros, test de ikigai gratuito, talleres y newsletter.",
+      "sameAs": [
+        "https://manelrueda.com",
+        "https://ikigaier.substack.com",
+        "https://substack.com/@manelrueda",
+        "https://www.instagram.com/manel_rueda/",
+        "https://www.tiktok.com/@manelbcn68",
+        "https://www.amazon.es/stores/Manel-Rueda/author/B0GX5X8QX7"
+      ],
+      "email": "hola@ikigaier.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "información",
+        "email": "hola@ikigaier.com",
+        "availableLanguage": [
+          "es",
+          "ca",
+          "en"
+        ]
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ES"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.ikigaier.com/#person",
+      "name": "Manel Rueda",
+      "url": "https://www.ikigaier.com/es/manel-rueda/",
+      "image": "https://www.ikigaier.com/assets/images/manel-rueda.jpg?v=3",
+      "jobTitle": "Autor",
+      "sameAs": [
+        "https://manelrueda.com",
+        "https://ikigaier.substack.com",
+        "https://substack.com/@manelrueda",
+        "https://www.instagram.com/manel_rueda/",
+        "https://www.amazon.es/stores/Manel-Rueda/author/B0GX5X8QX7"
+      ],
+      "description": "Autor y creador de ikigaier. Escribe sobre el ikigai consciente y la unión del hacer y el ser.",
+      "worksFor": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "ES"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "información",
+        "email": "hola@ikigaier.com"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.ikigaier.com/es/blog/propositos-de-ano-nuevo/#article",
+      "isPartOf": {
+        "@id": "https://www.ikigaier.com/#website"
+      },
+      "mainEntityOfPage": "https://www.ikigaier.com/es/blog/propositos-de-ano-nuevo/",
+      "headline": "Propósitos de año nuevo: lo que no te contaron",
+      "description": "Cuatro mitos sobre los propósitos de año nuevo, qué dicen los estudios de verdad y cómo hacer la lista al revés: mirar qué venía ya en marcha antes de enero.",
+      "inLanguage": "es",
+      "image": "https://www.ikigaier.com/assets/images/og-image.png?v=2",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "articleSection": "Ikigai y propósito",
+      "author": {
+        "@id": "https://www.ikigaier.com/#person"
+      },
+      "publisher": {
+        "@id": "https://www.ikigaier.com/#organization"
+      },
+      "about": [{"@type": "Thing", "name": "Propósitos de año nuevo"}, {"@type": "Thing", "name": "Hábitos"}]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.ikigaier.com/es/blog/propositos-de-ano-nuevo/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.ikigaier.com/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.ikigaier.com/es/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Propósitos de año nuevo",
+          "item": "https://www.ikigaier.com/es/blog/propositos-de-ano-nuevo/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.ikigaier.com/es/blog/propositos-de-ano-nuevo/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cuánta gente cumple sus propósitos de año nuevo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende del estudio y de cómo se pregunte. En uno sueco de 2020, el 55 % de quienes respondieron al cabo de un año decía cumplirlos. En otro más antiguo, con 200 personas, seguía el 40 % a los seis meses y el 19 % a los dos años."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es verdad que un hábito se crea en 21 días?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No hay estudios que lo respalden. En la investigación del University College London la media fue de 66 días, con diferencias enormes entre personas: de 18 a 254."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué es la lista de propósitos al revés?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apuntar tres cosas relevantes del año que termina y desde cuándo venían, antes de decidir nada para el siguiente. Sirve para ver qué hay ya en marcha."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="/es/" class="site-header-logo" aria-label="ikigaier · Inicio">
+        <img src="/assets/images/logo-ikigaier-bicolor-600.webp" srcset="/assets/images/logo-ikigaier-bicolor-400.webp 400w, /assets/images/logo-ikigaier-bicolor-600.webp 600w" sizes="(max-width: 760px) 193px, 293px" alt="ikigaier" width="293" height="92" fetchpriority="high">
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-header-nav" id="nav-links" aria-label="Navegación principal">
+        <a href="/es/">Inicio</a>
+        <a href="/es/libros/">Libros</a>
+        <a href="/es/talleres/">Talleres</a>
+        <a href="/es/ikigai/">Ikigai</a>
+        <a href="/es/que-es-ikigaier/">Qué es ikigaier</a>
+        <a href="/es/blog/" aria-current="page">Blog</a>
+        <a href="/es/manel-rueda/">Sobre mí</a>
+        <a href="https://app.ikigaier.com/es/login">Entrar</a>
+        <a href="/es/test-de-ikigai/" class="nav-destacado">Test ikigai gratis</a>
+      </nav>
+    </div>
+    <div class="nav-overlay" id="nav-overlay"></div>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Migas de pan">
+    <a href="/es/">Inicio</a><span aria-hidden="true">›</span><a href="/es/blog/">Blog</a><span aria-hidden="true">›</span><span>Propósitos de año nuevo</span>
+  </nav>
+
+  <main id="contenido">
+    <article class="article-wrap">
+
+      <header class="article-head">
+        <h1>Propósitos de año nuevo: lo que no te contaron</h1>
+        <p class="article-standfirst">Cuatro ideas que damos por buenas cada diciembre, lo que dicen los estudios y la lista que he hecho yo este año, al revés.</p>
+        <div class="article-byline">
+          <span class="author"><a href="/es/manel-rueda/">Manel Rueda</a></span>
+          <span class="role">Autor y creador de ikigaier</span>
+          <time datetime="2026-12-25">25 de diciembre de 2026</time>
+        </div>
+      </header>
+
+
+      <div class="prose">
+
+        <p>He publicado un libro sobre ikigai y este año no he hecho lista de propósitos. Lo conté hace unos días en <a href="https://ikigaier.substack.com/p/este-ano-no-voy-a-hacer-lista-de" target="_blank" rel="noopener">una carta</a>, con cierto apuro, porque se supone que quien escribe de esto llega a diciembre con las ideas muy claras.</p>
+
+        <p>No tengo nada contra los propósitos. Lo que me chirría son algunas cosas que repetimos sobre ellos cada año y que, cuando las miras de cerca, se sostienen regular.</p>
+
+        <h2 id="nadie-los-cumple">«Total, nadie los cumple»</h2>
+
+        <p>Es la frase de cada enero, y los datos son bastante menos tristes. En Suecia siguieron durante un año a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288" target="_blank" rel="noopener">1.066 personas con propósitos de año nuevo</a>. De las que contestaron al final, el 55 % decía que lo estaba cumpliendo.</p>
+
+        <p>Tiene dos peros. Lo decían ellas mismas, nadie fue a comprobarlo. Y casi una de cada tres ya no respondió, que también es una forma de responder.</p>
+
+        <p>Un estudio más antiguo, con 200 personas, da cifras más bajas: a la semana seguía el 77 %, a los seis meses el 40 % y a los dos años el 19 %. Así que si en febrero lo has dejado, tienes mucha compañía. Y si lo mantienes, tampoco eres un bicho raro.</p>
+
+        <h2 id="voluntad">«Si fallas, es que te falta voluntad»</h2>
+
+        <p>Lo mío son las galletas. Llevo tres o cuatro días perfectos, llega una preocupación del trabajo o de casa, y ahí están, siempre en el mismo sitio, esperando. Durante mucho tiempo la conclusión fue que no tenía arreglo. Con los años me he fijado en otra cosa: los días que no las necesito son los que no traen nada pesándome por dentro. Mi voluntad es la misma.</p>
+
+        <p>La voluntad ayuda, claro. Pero le pedimos que cargue sola con todo cuando se van las ganas, y las ganas se van siempre, porque son una emoción y las emociones suben y bajan. Pedirles que sostengan un cambio de meses es pedirle a una ola que sostenga un edificio.</p>
+
+        <p>El estudio sueco encontró algo más útil que apretar los dientes. Quienes se proponían empezar algo salieron mejor parados que quienes se proponían dejar algo: un 59 % frente a un 47 %. «Salir a caminar después de cenar» le da al cuerpo algo que hacer. «Dejar el sofá» solo le recuerda el sofá.</p>
+
+        <h2 id="21-dias">«En 21 días ya es un hábito»</h2>
+
+        <p>La cifra parece venir de <a href="https://www.ucl.ac.uk/epidemiology-health-care/research/behavioural-science-health/research/healthy-habits/science-of-habits" target="_blank" rel="noopener">observaciones sobre cirugía plástica</a>, de lo que tardaba la gente en acostumbrarse a su nueva cara. Alguien la pasó a los hábitos y ahí se quedó.</p>
+
+        <p>Cuando en Londres lo midieron, con <a href="https://core.ac.uk/download/70653523.pdf" target="_blank" rel="noopener">96 voluntarios</a>, la media fue de 66 días. Entre unas personas y otras iba de 18 a 254. O sea que el 22 de enero lo normal es que siga costando, y eso no dice nada malo de ti.</p>
+
+        <p>Del mismo trabajo me quedo con un detalle: saltarse un día no estropeaba el proceso. Se puede fallar un martes y seguir el miércoles sin volver a empezar.</p>
+
+        <h2 id="empezar-de-cero">«El 1 de enero empiezas de cero»</h2>
+
+        <p>Esta es la que más me interesa, porque es la que me ha hecho cambiar la lista.</p>
+
+        <p>Este año, en lugar de apuntar lo que quiero hacer, apunté lo que ya había hecho y había sido relevante para mí. Al leerla vi que casi todo venía de antes.</p>
+
+        <p>El libro llevaba tiempo escrito y no me decidía a soltarlo. Salió para Sant Jordi. Los talleres, de los que vuelvo cansado y con más energía que al llegar, tampoco son nuevos: de chaval, en el pueblo de Andalucía donde veraneaba, monté una escuela en la cámara de la casa de mis abuelos y cobraba un duro al día. Han pasado más de cuarenta años y sigo en algo bastante parecido.</p>
+
+        <p>Nada de eso salió de una lista de enero. Una lista de propósitos mira lo que te falta. La lista al revés enseña lo que repites sin que nadie te lo pida, y ahí el <a href="/es/blog/ikigai-y-proposito/">propósito deja más pistas</a> que en cualquier hoja en blanco.</p>
+
+        <h2 id="lista-al-reves">Cómo hacer la lista al revés</h2>
+
+        <p>Hace falta un papel y un rato tranquilo.</p>
+
+        <ol>
+          <li>Apunta tres cosas de este año que hayan sido relevantes para ti. Relevantes para ti, aunque a nadie más le digan nada.</li>
+          <li>Al lado de cada una, escribe desde cuándo venía. A veces sale un año, a veces treinta.</li>
+          <li>Elige una y piensa cuál sería su siguiente paso pequeño. Que quepa en una semana normal, con cansancio incluido.</li>
+        </ol>
+
+        <p>Si después de eso te apetece ponerte un propósito, adelante. Solo miraría una cosa antes: si es tuyo o si lo apuntas porque es lo que toca. Hay propósitos que llevan años en la lista y nunca los elegimos nosotros.</p>
+
+        <p>Y si no te sale ninguna cosa relevante, tampoco pasa nada. Hay años de aguantar, y aguantar también cuenta para el papel.</p>
+
+        <p class="invitacion">Si prefieres hacerlo acompañado, el mes gratuito de ikigaier va por ahí: dos correos por semana durante cuatro semanas, con un ejercicio pequeño cada vez. <a href="/es/programa-ikigai-gratis/">Ver cómo es el mes gratis →</a></p>
+
+        <p>Yo en 2027 voy a seguir con lo mío, que ya estaba empezado. Lo de las galletas lo voy viendo.</p>
+
+        <h2 id="preguntas">Preguntas frecuentes</h2>
+        <div class="faq">
+          <div class="faq-item">
+            <h3>¿Cuánta gente cumple sus propósitos de año nuevo?</h3>
+            <p>Depende del estudio y de cómo se pregunte. En uno sueco de 2020, el 55 % de quienes respondieron al cabo de un año decía cumplirlos. En otro más antiguo, con 200 personas, seguía el 40 % a los seis meses y el 19 % a los dos años.</p>
+          </div>
+          <div class="faq-item">
+            <h3>¿Es verdad que un hábito se crea en 21 días?</h3>
+            <p>No hay estudios que lo respalden. En la investigación del University College London la media fue de 66 días, con diferencias enormes entre personas: de 18 a 254.</p>
+          </div>
+          <div class="faq-item">
+            <h3>¿Qué es la lista de propósitos al revés?</h3>
+            <p>Apuntar tres cosas relevantes del año que termina y desde cuándo venían, antes de decidir nada para el siguiente. Sirve para ver qué hay ya en marcha.</p>
+          </div>
+        </div>
+
+        <aside class="sigue-leyendo" aria-label="Sigue leyendo">
+          <p class="sigue-etiqueta">Sigue leyendo</p>
+          <ul>
+            <li><a href="/es/blog/ikigai-y-proposito/">¿Ikigai es lo mismo que propósito de vida?</a></li>
+            <li><a href="/es/blog/sentido-de-la-vida-camino/">Buscar sentido es un camino: lo que he llamado ikigaier</a></li>
+            <li><a href="/es/blog/mascara-exigente/">Máscara exigente: el miedo a no estar a la altura</a></li>
+          </ul>
+        </aside>
+
+        <div class="programa-bloque">
+          <p class="programa-etiqueta">Programa gratuito · 4 semanas</p>
+          <h3>Un mes, sin empezar de cero</h3>
+          <p>«Un mes conociendo tu ikigai» empieza con un test de unos diez minutos. Después llegan dos correos por semana durante cuatro semanas, con un ejercicio cada vez. La segunda semana va de lo que hay debajo: la frase que te dices cuando abandonas lo que empiezas, y de quién es esa voz.</p>
+          <a href="https://app.ikigaier.com/es/programa/empezar?src=web" class="btn btn-primary">Empezar el mes gratis</a>
+          <p class="programa-nota">Gratis · con tu cuenta ikigaier (con Google, un clic) · te das de baja cuando quieras · <a href="/es/programa-ikigai-gratis/">cómo es el mes</a></p>
+        </div>
+
+        <h2 id="fuentes">Fuentes</h2>
+
+        <div class="fuentes">
+          <ol>
+            <li>Oscarsson, M., Carlbring, P., Andersson, G. y Rozental, A. (2020). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288" target="_blank" rel="noopener">A large-scale experiment on New Year’s resolutions</a>. <em>PLOS ONE</em>, 15(12). Recoge también las cifras del estudio de Norcross y Vangarelli con 200 personas.</li>
+            <li>Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W. y Wardle, J. (2010). <a href="https://core.ac.uk/download/70653523.pdf" target="_blank" rel="noopener">How are habits formed</a>. <em>European Journal of Social Psychology</em>, 40, 998–1009.</li>
+            <li>University College London. <a href="https://www.ucl.ac.uk/epidemiology-health-care/research/behavioural-science-health/research/healthy-habits/science-of-habits" target="_blank" rel="noopener">The science of habits</a>.</li>
+            <li>Rueda, Manel. <em>No todo lo que te frena es tuyo</em> (las galletas y la ola).</li>
+          </ol>
+          <p class="nota-editorial">Última actualización: 25 de diciembre de 2026.</p>
+        </div>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <picture>
+      <source srcset="/assets/images/bigote-separador-300.webp?v=2" type="image/webp">
+      <img class="footer-ikionda" src="/assets/images/bigote-separador-300.png?v=2" alt="Bigote de ikigaier" width="180" height="135" aria-hidden="true" decoding="async">
+    </picture>
+    <p>ikigaier · Manel Rueda · 2026</p>
+    <p class="footer-legal"><a href="/es/privacidad/">Política de privacidad</a> · <a href="/es/cookies/">Política de cookies</a> · <button type="button" class="iki-cookies-config" data-cookies-config>Configurar cookies</button></p>
+    <a class="footer-link-back" href="https://manelrueda.com" target="_blank" rel="me noopener">← volver a manelrueda.com</a>
+  </footer>
+
+  <script src="/assets/js/main.js?v=2" defer></script>
+  <script src="/assets/js/embudo.js?v=1" defer></script>
+<script src="/assets/js/guia.js?v=9" defer></script>
+  <script src="/assets/js/cookies.js?v=2" defer></script>
+</body>
+</html>
